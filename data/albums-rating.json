@@ -159,7 +159,7 @@
         "number": 16
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "The Dark Side of The Moon",
@@ -182,7 +182,8 @@
           "high": 4.25
         },
         "min_rating": 4.25,
-        "max_rating": 4.5
+        "max_rating": 4.5,
+        "number": 1
       },
       {
         "name": "On The Run",
@@ -190,7 +191,8 @@
         "range": {
           "low": 3.5,
           "high": 3.725
-        }
+        },
+        "number": 2
       },
       {
         "name": "Time",
@@ -198,7 +200,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "The Great Gig in the Sky",
@@ -206,7 +209,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Money",
@@ -214,7 +218,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Us and Them",
@@ -222,7 +227,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Any Colour you Like",
@@ -230,7 +236,8 @@
         "range": {
           "low": 4.875,
           "high": 5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Brain Damage",
@@ -238,7 +245,8 @@
         "range": {
           "low": 4.875,
           "high": 5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Eclipse",
@@ -246,7 +254,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 9
       }
     ],
     "listened": false
@@ -396,7 +405,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 1
       },
       {
         "name": "Sierra Leone",
@@ -404,7 +414,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 2
       },
       {
         "name": "Sweet Life",
@@ -412,7 +423,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "Super Rich Kids",
@@ -420,7 +432,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Pilot Jones",
@@ -428,7 +441,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 5
       },
       {
         "name": "Crack Rock",
@@ -436,7 +450,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Pyramids",
@@ -444,7 +459,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Lost",
@@ -452,7 +468,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 8
       },
       {
         "name": "White",
@@ -460,7 +477,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 9
       },
       {
         "name": "Monks",
@@ -468,7 +486,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 10
       },
       {
         "name": "Bad Religion",
@@ -476,7 +495,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 11
       },
       {
         "name": "Pink Matter",
@@ -484,7 +504,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 12
       },
       {
         "name": "Forrest Gump",
@@ -492,7 +513,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 13
       }
     ],
     "listened": true
@@ -516,7 +538,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "Ex Factor",
@@ -524,7 +547,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 2
       },
       {
         "name": "To Zion",
@@ -532,7 +556,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "Doo Wop (That Thing)",
@@ -540,7 +565,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Superstar",
@@ -548,7 +574,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Final Hour",
@@ -556,7 +583,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 6
       },
       {
         "name": "When It Hurts So Bad",
@@ -564,7 +592,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 7
       },
       {
         "name": "I Used to Love Him",
@@ -572,7 +601,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Forgive Them Father",
@@ -580,7 +610,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 9
       },
       {
         "name": "Every Ghetto, Every City",
@@ -588,7 +619,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 10
       },
       {
         "name": "Nothing Even Matters",
@@ -596,7 +628,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 11
       },
       {
         "name": "Everything is Everything",
@@ -604,7 +637,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 12
       },
       {
         "name": "The Misseducation of Lauryn Hill",
@@ -612,7 +646,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 13
       },
       {
         "name": "Can Take my Eyes Off of You",
@@ -620,7 +655,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 14
       },
       {
         "name": "Tell Him",
@@ -628,7 +664,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 15
       }
     ],
     "listened": true
@@ -652,7 +689,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "Concorde",
@@ -660,7 +698,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Bread Song",
@@ -668,7 +707,8 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 3
       },
       {
         "name": "Good Will Hunting",
@@ -676,7 +716,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 4
       },
       {
         "name": "Haldern",
@@ -684,7 +725,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 5
       },
       {
         "name": "Mark's Theme",
@@ -692,7 +734,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "The Place Where He Inserted the Blade",
@@ -700,7 +743,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Snow Globes",
@@ -708,7 +752,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 8
       },
       {
         "name": "Basketball Shoes",
@@ -716,7 +761,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 9
       }
     ],
     "listened": true
@@ -740,7 +786,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 1
       },
       {
         "name": "Cementerio Club",
@@ -748,7 +795,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Por",
@@ -756,7 +804,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "Supercheria",
@@ -764,7 +813,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 4
       },
       {
         "name": "La Sed Verdadera",
@@ -772,7 +822,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "La Cantata de Puentes Amarillos",
@@ -780,7 +831,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Bajan",
@@ -788,7 +840,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "A Starosta, el Idiota",
@@ -796,7 +849,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Las Habladurias del Mundo",
@@ -804,10 +858,11 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 9
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Master of Puppets",
@@ -828,7 +883,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "Master Of Puppets",
@@ -836,7 +892,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "The Thing That Not Should Be",
@@ -844,7 +901,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "Welcome Home (Sanitarium)",
@@ -852,7 +910,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 4
       },
       {
         "name": "Disposable Heroes",
@@ -860,7 +919,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Lepper Messias",
@@ -868,7 +928,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 6
       },
       {
         "name": "Orion",
@@ -876,7 +937,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Damage Inc",
@@ -884,7 +946,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 8
       }
     ],
     "listened": false
@@ -908,7 +971,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 1
       },
       {
         "name": "Marilyn, la Cenicienta y las Mujeres",
@@ -916,7 +980,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 2
       },
       {
         "name": "No te dejes Desanimar",
@@ -924,7 +989,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Que se Puede Hacer Salvo ver Peliculas",
@@ -932,7 +998,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Hipercandombe",
@@ -940,7 +1007,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "El vendedor de las muñecas de plástico",
@@ -948,7 +1016,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 6
       },
       {
         "name": "Ruta Perdedora",
@@ -956,7 +1025,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 7
       },
       {
         "name": "En las Calles de Costa Rica",
@@ -964,7 +1034,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 8
       }
     ],
     "listened": true
@@ -988,7 +1059,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Gimme the Loot",
@@ -996,7 +1068,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 2
       },
       {
         "name": "Machine Gun Funk",
@@ -1004,7 +1077,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Warning",
@@ -1012,7 +1086,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Ready to Die",
@@ -1020,7 +1095,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 5
       },
       {
         "name": "One More Chance",
@@ -1028,7 +1104,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "The What",
@@ -1036,7 +1113,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Juicy",
@@ -1044,7 +1122,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 8
       },
       {
         "name": "Everyday Struggle",
@@ -1052,7 +1131,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 9
       },
       {
         "name": "Me and My Bitch",
@@ -1060,7 +1140,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 10
       },
       {
         "name": "Big Poppa",
@@ -1068,7 +1149,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 11
       },
       {
         "name": "Respect",
@@ -1076,7 +1158,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 12
       },
       {
         "name": "Friend of Mine",
@@ -1084,7 +1167,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 13
       },
       {
         "name": "Unbelievable",
@@ -1092,7 +1176,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 14
       },
       {
         "name": "Suicidal Thoughts",
@@ -1100,10 +1185,11 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 15
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "La Dulzura",
@@ -1124,7 +1210,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "La Complicidad",
@@ -1132,7 +1219,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 2
       },
       {
         "name": "Amante Luz",
@@ -1140,7 +1228,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Para Estar",
@@ -1148,7 +1237,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "En la Oscuridad",
@@ -1156,7 +1246,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 5
       },
       {
         "name": "Baja la Presion",
@@ -1164,7 +1255,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Ilegal",
@@ -1172,7 +1264,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Somos Muchos",
@@ -1182,7 +1275,8 @@
           "high": 4.75
         },
         "min_rating": 4.5,
-        "max_rating": 4.75
+        "max_rating": 4.75,
+        "number": 8
       },
       {
         "name": "De Tope al Fondo",
@@ -1190,7 +1284,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "Me Faltabas Tu",
@@ -1198,7 +1293,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 10
       },
       {
         "name": "Verso Terso",
@@ -1206,7 +1302,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 11
       },
       {
         "name": "La Espera",
@@ -1214,7 +1311,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 12
       }
     ],
     "listened": false
@@ -1380,7 +1478,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "For Free?",
@@ -1388,7 +1487,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 2
       },
       {
         "name": "King kunta",
@@ -1396,7 +1496,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Institutionalized",
@@ -1404,7 +1505,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 4
       },
       {
         "name": "These Walls",
@@ -1412,7 +1514,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "U",
@@ -1420,7 +1523,8 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 6
       },
       {
         "name": "Alright",
@@ -1428,7 +1532,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 7
       },
       {
         "name": "For Sale?",
@@ -1436,7 +1541,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 8
       },
       {
         "name": "Momma",
@@ -1444,7 +1550,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "Hood Politics",
@@ -1452,7 +1559,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 10
       },
       {
         "name": "How Much a Dollar Cost",
@@ -1460,7 +1568,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 11
       },
       {
         "name": "Complexion",
@@ -1468,7 +1577,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 12
       },
       {
         "name": "The Blacker The Berry",
@@ -1476,7 +1586,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 13
       },
       {
         "name": "You Ain't gotta Lie",
@@ -1484,7 +1595,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 14
       },
       {
         "name": "I",
@@ -1492,7 +1604,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 15
       },
       {
         "name": "Mortal Man",
@@ -1500,7 +1613,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 16
       }
     ],
     "listened": false
@@ -1524,7 +1638,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Welcome to the Machine",
@@ -1532,7 +1647,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 2
       },
       {
         "name": "Have a Cigar",
@@ -1540,7 +1656,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Wish You were Here",
@@ -1548,7 +1665,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Shine on your Crazy Diamond Part VI - IX",
@@ -1556,10 +1674,11 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 5
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Clics modernos",
@@ -1580,7 +1699,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "No Soy un Extraño",
@@ -1588,7 +1708,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 2
       },
       {
         "name": "Dos Cero Uno",
@@ -1596,7 +1717,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 3
       },
       {
         "name": "Nuevos Trapos",
@@ -1604,7 +1726,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 4
       },
       {
         "name": "Bancate Este Defecto",
@@ -1612,7 +1735,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 5
       },
       {
         "name": "No me Dejan Salir",
@@ -1620,7 +1744,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Los Dinosaurios",
@@ -1628,7 +1753,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Plateado sobre Plateado",
@@ -1636,7 +1762,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Ojos de Videotape",
@@ -1644,7 +1771,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 9
       }
     ],
     "listened": true
@@ -1668,7 +1796,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Paranoid Android",
@@ -1676,7 +1805,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Subterranean Homesick Alien",
@@ -1684,7 +1814,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Exit Music (For a Film)",
@@ -1694,7 +1825,8 @@
           "high": 4.5
         },
         "min_rating": 4.5,
-        "max_rating": 4.5
+        "max_rating": 4.5,
+        "number": 4
       },
       {
         "name": "Let Down",
@@ -1702,7 +1834,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Karma Police",
@@ -1710,7 +1843,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Electioneering",
@@ -1718,7 +1852,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 7
       },
       {
         "name": "Climbing up the Walls",
@@ -1726,7 +1861,8 @@
         "range": {
           "low": 3,
           "high": 3
-        }
+        },
+        "number": 8
       },
       {
         "name": "No Surprises",
@@ -1734,7 +1870,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "Lucky",
@@ -1742,7 +1879,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 10
       },
       {
         "name": "The Tourist",
@@ -1750,7 +1888,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 11
       }
     ],
     "listened": true
@@ -1764,9 +1903,9 @@
     "main_genre": "Hip Hop Classic",
     "genre": "East Coast Hip Hop, Conscious Hip Hop, Boom Bap",
     "duration": 60,
-    "rate": 4.6923,
+    "rate": 4.6923076923076925,
     "avg_rate": 4.5,
-    "like_percentage": 65.38,
+    "like_percentage": 65.38461538461539,
     "songs": [
       {
         "name": "Red Intro",
@@ -1774,7 +1913,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "How Many Mics",
@@ -1782,7 +1922,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Ready or Not",
@@ -1790,7 +1931,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Zealots",
@@ -1798,15 +1940,19 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "The Beast",
-        "rate": 4.375,
+        "rate": 4.125,
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 5,
+        "min_rating": 4,
+        "max_rating": 4.25
       },
       {
         "name": "Fuu Gee La",
@@ -1814,7 +1960,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Family Business",
@@ -1822,7 +1969,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 7
       },
       {
         "name": "Killig me Softly With This Song",
@@ -1830,7 +1978,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 8
       },
       {
         "name": "The Score",
@@ -1838,7 +1987,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "The Mask",
@@ -1846,15 +1996,19 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 10
       },
       {
         "name": "Cowboys",
-        "rate": 5,
+        "rate": 5.25,
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 11,
+        "min_rating": 5,
+        "max_rating": 5.5
       },
       {
         "name": "No Woman No Cry",
@@ -1862,7 +2016,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 12
       },
       {
         "name": "Manifest / Outro",
@@ -1870,7 +2025,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 13
       }
     ],
     "listened": false
@@ -1894,7 +2050,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "Despues de la Playa",
@@ -1902,7 +2059,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Me Porto Bonito",
@@ -1910,7 +2068,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "Titi me Pregunto",
@@ -1918,7 +2077,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Un Ratito",
@@ -1926,7 +2086,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 5
       },
       {
         "name": "Yo no Soy Celoso",
@@ -1934,7 +2095,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 6
       },
       {
         "name": "Tarot",
@@ -1942,7 +2104,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 7
       },
       {
         "name": "Neverita",
@@ -1950,7 +2113,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 8
       },
       {
         "name": "La Corriente",
@@ -1958,7 +2122,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 9
       },
       {
         "name": "Efecto",
@@ -1966,7 +2131,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 10
       },
       {
         "name": "Party",
@@ -1974,7 +2140,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 11
       },
       {
         "name": "Aguacero",
@@ -1982,7 +2149,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 12
       },
       {
         "name": "Enseñame a Bailar",
@@ -1990,7 +2158,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 13
       },
       {
         "name": "Ojitos Lindos",
@@ -1998,7 +2167,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 14
       },
       {
         "name": "Dos Mil 16",
@@ -2006,7 +2176,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 15
       },
       {
         "name": "El Apagon",
@@ -2014,7 +2185,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 16
       },
       {
         "name": "Otro Atardecer",
@@ -2022,7 +2194,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 17
       },
       {
         "name": "Un Coco",
@@ -2030,7 +2203,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 18
       },
       {
         "name": "Andrea",
@@ -2038,7 +2212,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 19
       },
       {
         "name": "Me Fui de Vacaciones",
@@ -2046,7 +2221,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 20
       },
       {
         "name": "Un Verano sin Ti",
@@ -2054,7 +2230,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 21
       },
       {
         "name": "Agosto",
@@ -2062,7 +2239,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 22
       },
       {
         "name": "Callaita",
@@ -2070,10 +2248,11 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 23
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Selling England by the Pound",
@@ -2094,7 +2273,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "I Know What I Like",
@@ -2102,7 +2282,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Firth of Fifth",
@@ -2110,7 +2291,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "More Fool Me",
@@ -2118,7 +2300,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 4
       },
       {
         "name": "The Battle of Epping Forest",
@@ -2126,7 +2309,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 5
       },
       {
         "name": "After the Ordeal",
@@ -2134,7 +2318,8 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 6
       },
       {
         "name": "The Cinema Show",
@@ -2142,7 +2327,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Aisle of Plenty",
@@ -2150,7 +2336,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 8
       }
     ],
     "listened": true
@@ -2174,7 +2361,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "And Justice For All",
@@ -2182,7 +2370,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Eye of Beholder",
@@ -2190,7 +2379,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "One",
@@ -2198,7 +2388,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 4
       },
       {
         "name": "The Shortest Straw",
@@ -2206,7 +2397,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 5
       },
       {
         "name": "Haver of Sorrow",
@@ -2214,7 +2406,8 @@
         "range": {
           "low": 3.5,
           "high": 3.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "The Frayed Ends of Sanity",
@@ -2222,7 +2415,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 7
       },
       {
         "name": "To Live is To Die",
@@ -2230,7 +2424,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 8
       },
       {
         "name": "Dyes Eve",
@@ -2238,7 +2433,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 9
       }
     ],
     "listened": false
@@ -2252,9 +2448,9 @@
     "main_genre": "Hip Hop Classic",
     "genre": "East Coast Hip Hop",
     "duration": 40,
-    "rate": 4.6806,
+    "rate": 4.694444444444445,
     "avg_rate": 4.5,
-    "like_percentage": 77.78,
+    "like_percentage": 77.77777777777779,
     "songs": [
       {
         "name": "N.Y State of Mind",
@@ -2262,7 +2458,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "Life's a Bitch",
@@ -2270,15 +2467,19 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 2
       },
       {
         "name": "The World is Yours",
-        "rate": 4.75,
+        "rate": 4.875,
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 3,
+        "min_rating": 4.75,
+        "max_rating": 5
       },
       {
         "name": "Halftime",
@@ -2286,7 +2487,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Memory Lane",
@@ -2294,7 +2496,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 5
       },
       {
         "name": "One Love",
@@ -2302,7 +2505,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "One Time 4 Your Mind",
@@ -2310,7 +2514,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 7
       },
       {
         "name": "Represent",
@@ -2318,7 +2523,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 8
       },
       {
         "name": "It Ain't Hard to Tell",
@@ -2326,10 +2532,11 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 9
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Revolver",
@@ -2350,7 +2557,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Eleanor Rigby",
@@ -2358,7 +2566,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "I'm Only Sleeping",
@@ -2366,7 +2575,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Love You Too",
@@ -2374,7 +2584,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 4
       },
       {
         "name": "Here, There and Everywhere",
@@ -2382,7 +2593,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Yellow Submarine",
@@ -2390,7 +2602,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 6
       },
       {
         "name": "She Said She Said",
@@ -2398,7 +2611,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Good Day Sunshine",
@@ -2406,7 +2620,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 8
       },
       {
         "name": "And Your Bird Can Sing",
@@ -2414,7 +2629,8 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 9
       },
       {
         "name": "For No One",
@@ -2422,7 +2638,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 10
       },
       {
         "name": "Doctor Robert",
@@ -2430,7 +2647,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 11
       },
       {
         "name": "I Want To Tell You",
@@ -2438,7 +2656,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 12
       },
       {
         "name": "Got to Get You Into my Life",
@@ -2446,7 +2665,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 13
       },
       {
         "name": "Tomorrow Never Knows",
@@ -2454,7 +2674,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 14
       }
     ],
     "listened": false
@@ -2468,9 +2689,9 @@
     "main_genre": "Rock Classic 70s",
     "genre": "Pop Rock, Folk Rock",
     "duration": 44,
-    "rate": 4.6771,
+    "rate": 4.677083333333333,
     "avg_rate": 4.5,
-    "like_percentage": 58.33,
+    "like_percentage": 58.333333333333336,
     "songs": [
       {
         "name": "Too Many People",
@@ -2478,7 +2699,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 1
       },
       {
         "name": "Three Legs",
@@ -2486,7 +2708,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Ram On",
@@ -2494,7 +2717,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Dear Boy",
@@ -2502,7 +2726,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 4
       },
       {
         "name": "Uncle Albert / Admiral Halsey",
@@ -2510,7 +2735,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Smile Away",
@@ -2518,7 +2744,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Heart of the Country",
@@ -2526,7 +2753,8 @@
         "range": {
           "low": 5,
           "high": 4.75
-        }
+        },
+        "number": 7
       },
       {
         "name": "Monkberry Moon Delight",
@@ -2534,15 +2762,19 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Eat at Home",
-        "rate": 3.5,
+        "rate": 3.625,
         "range": {
           "low": 3.5,
           "high": 3.5
-        }
+        },
+        "number": 9,
+        "min_rating": 3.5,
+        "max_rating": 3.75
       },
       {
         "name": "Long Haired Lady",
@@ -2550,15 +2782,19 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 10
       },
       {
         "name": "Ram On (Repise)",
-        "rate": 4.375,
+        "rate": 4.25,
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 11,
+        "min_rating": 4.25,
+        "max_rating": 4.25
       },
       {
         "name": "The Back Seat of My Car",
@@ -2566,7 +2802,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 12
       }
     ],
     "listened": true
@@ -3501,7 +3738,7 @@
     "main_genre": "Rock New Wave 10's",
     "genre": "Indie Rock, Post-Punk, New Wave",
     "duration": 46,
-    "rate": 4.680555555555555,
+    "rate": 4.694444444444445,
     "avg_rate": 4.5,
     "like_percentage": 61.11111111111111,
     "songs": [
@@ -3536,12 +3773,14 @@
       },
       {
         "name": "Bad Decisions",
-        "rate": 4.125,
+        "rate": 4.25,
         "range": {
           "low": 4,
           "high": 4.25
         },
-        "number": 4
+        "number": 4,
+        "min_rating": 4.25,
+        "max_rating": 4.25
       },
       {
         "name": "Eternal Summer",
@@ -3888,9 +4127,9 @@
     "main_genre": "Rock New Wave 00s",
     "genre": "Rock Opera, Pop Punk, Alternative Rock",
     "duration": 52,
-    "rate": 4.6635,
+    "rate": 4.653846153846154,
     "avg_rate": 4.5,
-    "like_percentage": 69.23,
+    "like_percentage": 65.38461538461539,
     "songs": [
       {
         "name": "The End",
@@ -3898,7 +4137,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Dead!",
@@ -3906,7 +4146,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "This Is How I Disappear",
@@ -3914,7 +4155,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 3
       },
       {
         "name": "The Sharpest Lives",
@@ -3922,7 +4164,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 4
       },
       {
         "name": "Welcome to the Black Parade",
@@ -3930,7 +4173,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "I Don't Love You",
@@ -3938,7 +4182,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "House of Wolves",
@@ -3946,7 +4191,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 7
       },
       {
         "name": "Cancer",
@@ -3954,7 +4200,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Mama",
@@ -3962,7 +4209,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "Sleep",
@@ -3970,15 +4218,19 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 10
       },
       {
         "name": "Teenagers",
-        "rate": 4.75,
+        "rate": 4.625,
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 11,
+        "min_rating": 4.5,
+        "max_rating": 4.75
       },
       {
         "name": "Disenchanted",
@@ -3986,7 +4238,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 12
       },
       {
         "name": "Famous Last Worlds",
@@ -3994,7 +4247,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 13
       }
     ],
     "listened": false
@@ -4330,7 +4584,7 @@
     "main_genre": "Soul - Funk - R&B",
     "genre": "Soul, Funk, Pop",
     "duration": 101,
-    "rate": 4.6625,
+    "rate": 4.66875,
     "avg_rate": 4.5,
     "like_percentage": 60,
     "songs": [
@@ -4340,7 +4594,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Have a Talk With God",
@@ -4348,7 +4603,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Village Ghetto Land",
@@ -4356,15 +4612,19 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "Contusion",
-        "rate": 4.25,
+        "rate": 4.375,
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 4,
+        "min_rating": 4.25,
+        "max_rating": 4.5
       },
       {
         "name": "Sir Duke",
@@ -4372,7 +4632,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "I Wish",
@@ -4380,7 +4641,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Knocks me Off my Feet",
@@ -4388,7 +4650,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Pastime Paradise",
@@ -4396,7 +4659,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 8
       },
       {
         "name": "Summer Soft",
@@ -4404,7 +4668,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 9
       },
       {
         "name": "Ordinary Pain",
@@ -4412,7 +4677,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 10
       },
       {
         "name": "Isn't She Lovely",
@@ -4420,7 +4686,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 11
       },
       {
         "name": "Joy Inside My Tears",
@@ -4428,7 +4695,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 12
       },
       {
         "name": "Black Man",
@@ -4436,7 +4704,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 13
       },
       {
         "name": "Ngiculela - Es una historia - I Am Singing",
@@ -4444,7 +4713,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 14
       },
       {
         "name": "If It's Magic",
@@ -4452,7 +4722,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 15
       },
       {
         "name": "As",
@@ -4460,7 +4731,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 16
       },
       {
         "name": "Another Star",
@@ -4468,7 +4740,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 17
       },
       {
         "name": "Saturn",
@@ -4476,7 +4749,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 18
       },
       {
         "name": "Ebony Eyes",
@@ -4484,7 +4758,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 19
       },
       {
         "name": "All Day Sucker",
@@ -4492,10 +4767,11 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 20
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "In Rainbows",
@@ -4506,7 +4782,7 @@
     "main_genre": "Rock New Wave 00s",
     "genre": "Art Rock, Alternative Rock",
     "duration": 43,
-    "rate": 4.6625,
+    "rate": 4.6875,
     "avg_rate": 4.5,
     "like_percentage": 55,
     "songs": [
@@ -4516,7 +4792,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Bodysnatchers",
@@ -4524,7 +4801,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Nude",
@@ -4532,15 +4810,19 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Weird Fishes / Arpeggi",
-        "rate": 5,
+        "rate": 5.25,
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 4,
+        "min_rating": 5,
+        "max_rating": 5.5
       },
       {
         "name": "All I need",
@@ -4548,7 +4830,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 5
       },
       {
         "name": "Faust Arp",
@@ -4556,7 +4839,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Reckoner",
@@ -4564,7 +4848,8 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 7
       },
       {
         "name": "House of Cards",
@@ -4572,7 +4857,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Jigsaw Falling into Place",
@@ -4580,7 +4866,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 9
       },
       {
         "name": "Videotape",
@@ -4588,10 +4875,11 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 10
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Hit Me Hard and Soft",
@@ -4991,7 +5279,7 @@
         }
       },
       {
-        "name": "Deja Bu",
+        "name": "Deja Vu",
         "rate": 4.25,
         "range": {
           "low": 4.25,
@@ -5047,7 +5335,7 @@
         }
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "El Jardín de los presentes",
@@ -5207,7 +5495,7 @@
         }
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Nevermind",
@@ -5679,7 +5967,7 @@
         }
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Count Your Blessings",
@@ -6130,17 +6418,17 @@
     "listened": false
   },
   {
-    "name": "Oddesey and Oracle",
+    "name": "Odessey and Oracle",
     "artist": "The Zombies",
     "image": "https://cdn.sonemic.net/i/600/w/b19c37c79bb428c5a759170078479de7/10607815/the-zombies-odessey-and-oracle-Cover-Art.jpg",
-    "year": 1967,
+    "year": 1968,
     "country": "Inglaterra",
     "main_genre": "Rock Classic 60s",
     "genre": "Psychedelic Rock, Baroque Pop",
     "duration": 36,
-    "rate": 4.6458,
+    "rate": 4.65625,
     "avg_rate": 4.5,
-    "like_percentage": 66.67,
+    "like_percentage": 66.66666666666667,
     "songs": [
       {
         "name": "Care of Cell 44",
@@ -6148,7 +6436,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 1
       },
       {
         "name": "A Rose for Emily",
@@ -6156,7 +6445,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Maybe After He's Gone",
@@ -6164,7 +6454,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 3
       },
       {
         "name": "Beechwood Park",
@@ -6172,15 +6463,19 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 4
       },
       {
         "name": "Brief Candles",
-        "rate": 4.875,
+        "rate": 5,
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 5,
+        "min_rating": 5,
+        "max_rating": 5
       },
       {
         "name": "Hung Up On a Dream",
@@ -6188,7 +6483,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Changes",
@@ -6196,7 +6492,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 7
       },
       {
         "name": "I Want Her She Wants Me",
@@ -6204,7 +6501,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 8
       },
       {
         "name": "This Will Be Our Year",
@@ -6212,7 +6510,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 9
       },
       {
         "name": "Butcher's Tale",
@@ -6220,7 +6519,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 10
       },
       {
         "name": "Friends of Mine",
@@ -6228,7 +6528,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 11
       },
       {
         "name": "Time of the Season",
@@ -6236,7 +6537,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 12
       }
     ],
     "listened": false
@@ -6372,7 +6674,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Casa de Nariño",
@@ -6380,7 +6683,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "No Está en Venta",
@@ -6388,7 +6692,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "Reflujo",
@@ -6396,7 +6701,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 4
       },
       {
         "name": "Piñata en el 301",
@@ -6404,7 +6710,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Discos Fuentes",
@@ -6412,7 +6719,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 6
       },
       {
         "name": "Aranjuez",
@@ -6420,7 +6728,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Valdor",
@@ -6428,7 +6737,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 8
       },
       {
         "name": "Sintomas de Popeye",
@@ -6436,7 +6746,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "Pambele",
@@ -6444,7 +6755,8 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 10
       },
       {
         "name": "El Tour del Sing Sing",
@@ -6452,7 +6764,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 11
       },
       {
         "name": "Todo lo Bueno Tarda",
@@ -6460,7 +6773,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 12
       }
     ],
     "listened": false
@@ -7370,9 +7684,9 @@
     "main_genre": "Hip Hop New Wave",
     "genre": "Abstract Hip Hop, Jazz Rap, Experimental Hip Hop",
     "duration": 47,
-    "rate": 4.631,
+    "rate": 4.636904761904762,
     "avg_rate": 4.5,
-    "like_percentage": 45.24,
+    "like_percentage": 45.23809523809524,
     "songs": [
       {
         "name": "Accordeon",
@@ -7380,7 +7694,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Meat Grinder",
@@ -7388,7 +7703,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 2
       },
       {
         "name": "Bistro",
@@ -7396,7 +7712,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Raid",
@@ -7404,7 +7721,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "American's Most Blunted",
@@ -7412,7 +7730,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Sickfit",
@@ -7420,7 +7739,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 6
       },
       {
         "name": "Rainbows",
@@ -7428,7 +7748,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 7
       },
       {
         "name": "Curls",
@@ -7436,7 +7757,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Do not Fire",
@@ -7444,7 +7766,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "Money Countdown",
@@ -7452,7 +7775,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 10
       },
       {
         "name": "The Shadows of Tomorrow",
@@ -7460,7 +7784,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 11
       },
       {
         "name": "Operation Lifesaver",
@@ -7468,7 +7793,8 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 12
       },
       {
         "name": "Figaro",
@@ -7476,7 +7802,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 13
       },
       {
         "name": "Hardcore Hustle",
@@ -7484,7 +7811,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 14
       },
       {
         "name": "Strange Ways",
@@ -7492,7 +7820,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 15
       },
       {
         "name": "Fancy Clown",
@@ -7500,15 +7829,19 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 16
       },
       {
         "name": "Eye",
-        "rate": 4.5,
+        "rate": 4.625,
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 17,
+        "min_rating": 4.5,
+        "max_rating": 4.75
       },
       {
         "name": "The Villians Theme",
@@ -7516,7 +7849,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 18
       },
       {
         "name": "All Caps",
@@ -7524,7 +7858,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 19
       },
       {
         "name": "Great Day",
@@ -7532,7 +7867,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 20
       },
       {
         "name": "Rinesthone Cowboy",
@@ -7540,7 +7876,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 21
       }
     ],
     "listened": false
@@ -7858,9 +8195,9 @@
     "main_genre": "Folklore Hispano",
     "genre": "Pop, Folk Pop, Bolero, Chamber Pop",
     "duration": 40,
-    "rate": 4.625,
+    "rate": 4.636363636363637,
     "avg_rate": 4.5,
-    "like_percentage": 54.55,
+    "like_percentage": 54.54545454545455,
     "songs": [
       {
         "name": "Pa Donde se Fue",
@@ -7868,7 +8205,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "Que Si",
@@ -7876,7 +8214,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Mi Buen Amor",
@@ -7884,15 +8223,19 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Ana",
-        "rate": 4.25,
+        "rate": 4.375,
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 4,
+        "min_rating": 4.25,
+        "max_rating": 4.5
       },
       {
         "name": "Amarrame",
@@ -7900,7 +8243,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 5
       },
       {
         "name": "Yo te Qui",
@@ -7908,7 +8252,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 6
       },
       {
         "name": "Primaveral",
@@ -7916,7 +8261,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "No te Fumes mi Marihuana",
@@ -7924,7 +8270,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 8
       },
       {
         "name": "Cielito de Abril",
@@ -7932,7 +8279,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "Flaco",
@@ -7940,7 +8288,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 10
       },
       {
         "name": "La Trenza",
@@ -7948,7 +8297,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 11
       }
     ],
     "listened": false
@@ -7972,7 +8322,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "Dreams",
@@ -7980,7 +8331,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Never Going Back Again",
@@ -7988,7 +8340,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Don't Stop",
@@ -7996,7 +8349,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Go Your Own Way",
@@ -8004,7 +8358,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Songbird",
@@ -8012,7 +8367,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 6
       },
       {
         "name": "The Chain",
@@ -8020,7 +8376,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "You Make Loving Fun",
@@ -8028,7 +8385,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 8
       },
       {
         "name": "I Don't Want to Know",
@@ -8036,7 +8394,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "Oh Daddy",
@@ -8044,7 +8403,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 10
       },
       {
         "name": "Gold Dust Woman",
@@ -8052,7 +8412,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 11
       }
     ],
     "listened": false
@@ -8154,7 +8515,7 @@
     "main_genre": "Rock New Wage 80s",
     "genre": "Pop Rock, Soft Rock",
     "duration": 42,
-    "rate": 4.6125,
+    "rate": 4.6,
     "avg_rate": 4.5,
     "like_percentage": 60,
     "songs": [
@@ -8164,7 +8525,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Make Belive",
@@ -8172,15 +8534,19 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 2
       },
       {
         "name": "I Won't Hold You Back",
-        "rate": 4,
+        "rate": 3.875,
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 3,
+        "min_rating": 3.75,
+        "max_rating": 4
       },
       {
         "name": "Good For Your",
@@ -8188,7 +8554,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "It's a Feeling",
@@ -8196,7 +8563,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 5
       },
       {
         "name": "Afraid of Love",
@@ -8204,7 +8572,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Lovers in the Night",
@@ -8212,7 +8581,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 7
       },
       {
         "name": "We Made It",
@@ -8220,7 +8590,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Waiting for Your Love",
@@ -8228,7 +8599,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 9
       },
       {
         "name": "Africa",
@@ -8236,7 +8608,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 10
       }
     ],
     "listened": false
@@ -8260,7 +8633,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "So Much Things To Say",
@@ -8268,7 +8642,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 2
       },
       {
         "name": "Guiltiness",
@@ -8276,7 +8651,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 3
       },
       {
         "name": "The Heaten",
@@ -8284,7 +8660,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Exodus",
@@ -8292,7 +8669,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 5
       },
       {
         "name": "Jamming",
@@ -8300,7 +8678,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 6
       },
       {
         "name": "Wait in Vain",
@@ -8308,7 +8687,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Turn Your Lights Down Low",
@@ -8316,7 +8696,8 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 8
       },
       {
         "name": "Three Litte Birds",
@@ -8324,7 +8705,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "One Love / People Get Ready",
@@ -8332,7 +8714,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 10
       }
     ],
     "listened": false
@@ -8442,7 +8825,7 @@
     "main_genre": "Pop",
     "genre": "Alt-Pop, Contemporary R&B, Electropop",
     "duration": 56,
-    "rate": 4.6,
+    "rate": 4.616666666666666,
     "avg_rate": 4.5,
     "like_percentage": 50,
     "songs": [
@@ -8452,15 +8835,19 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "I didn't Change my Number",
-        "rate": 3.75,
+        "rate": 3.875,
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 2,
+        "min_rating": 3.75,
+        "max_rating": 4
       },
       {
         "name": "Billie Bossa Nova",
@@ -8468,7 +8855,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "My Future",
@@ -8476,15 +8864,19 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 4
       },
       {
         "name": "Oxytocine",
-        "rate": 4.625,
+        "rate": 4.5,
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 5,
+        "min_rating": 4.5,
+        "max_rating": 4.5
       },
       {
         "name": "Gold Wing",
@@ -8492,7 +8884,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Lost Cause",
@@ -8500,7 +8893,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 7
       },
       {
         "name": "Halley's Commet",
@@ -8508,7 +8902,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 8
       },
       {
         "name": "Overheaded",
@@ -8516,23 +8911,30 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "Everybody Dies",
-        "rate": 4.875,
+        "rate": 5,
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 10,
+        "min_rating": 5,
+        "max_rating": 5
       },
       {
         "name": "Your Power",
-        "rate": 3.5,
+        "rate": 3.625,
         "range": {
           "low": 3.5,
           "high": 3.5
-        }
+        },
+        "number": 11,
+        "min_rating": 3.5,
+        "max_rating": 3.75
       },
       {
         "name": "NDA",
@@ -8540,7 +8942,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 12
       },
       {
         "name": "Therefore I am",
@@ -8548,7 +8951,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 13
       },
       {
         "name": "Happier than Ever",
@@ -8556,7 +8960,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 14
       },
       {
         "name": "Male Fantasy",
@@ -8564,10 +8969,11 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 15
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Mirage",
@@ -8578,9 +8984,9 @@
     "main_genre": "Rock Prog Classic",
     "genre": "Symphonic Prog, Progressive Rock",
     "duration": 39,
-    "rate": 4.6,
+    "rate": 4.625,
     "avg_rate": 4.5,
-    "like_percentage": 40,
+    "like_percentage": 50,
     "songs": [
       {
         "name": "Freefall",
@@ -8588,15 +8994,19 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Super Twister",
-        "rate": 4.625,
+        "rate": 4.75,
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 2,
+        "min_rating": 4.75,
+        "max_rating": 4.75
       },
       {
         "name": "Nimrodel",
@@ -8604,7 +9014,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Earthrise",
@@ -8612,7 +9023,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 4
       },
       {
         "name": "Lady Fantasy",
@@ -8620,7 +9032,10 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 5,
+        "min_rating": 5,
+        "max_rating": 5.5
       }
     ],
     "listened": false
@@ -8898,9 +9313,9 @@
     "main_genre": "Rock Classic 60s",
     "genre": "Art Rock, Experimental Rock, Noise Rock",
     "duration": 48,
-    "rate": 4.4659,
+    "rate": 4.4772727272727275,
     "avg_rate": 4,
-    "like_percentage": 59.09,
+    "like_percentage": 59.090909090909086,
     "songs": [
       {
         "name": "Sunday Morning",
@@ -8908,7 +9323,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "I'm Waiting for my Men",
@@ -8916,7 +9332,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Fatal Femme",
@@ -8924,7 +9341,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "Venus and Furious",
@@ -8932,7 +9350,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Run Run Run",
@@ -8940,7 +9359,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 5
       },
       {
         "name": "All Tomorrow Parties",
@@ -8948,7 +9368,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 6
       },
       {
         "name": "Heroine",
@@ -8956,7 +9377,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 7
       },
       {
         "name": "There's She Goes Again",
@@ -8964,7 +9386,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 8
       },
       {
         "name": "I'll be Your Mirror",
@@ -8972,15 +9395,19 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 9
       },
       {
         "name": "The Black Angel Death's Song",
-        "rate": 4.75,
+        "rate": 4.875,
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 10,
+        "min_rating": 4.75,
+        "max_rating": 5
       },
       {
         "name": "European Son",
@@ -8988,7 +9415,8 @@
         "range": {
           "low": 3,
           "high": 3
-        }
+        },
+        "number": 11
       }
     ],
     "listened": false
@@ -9010,25 +9438,29 @@
         "name": "Close to The Edge",
         "min_rating": 4.75,
         "max_rating": 5,
-        "rate": 4.875
+        "rate": 4.875,
+        "number": 1
       },
       {
         "name": "And You And I",
         "min_rating": 5,
         "max_rating": 5,
-        "rate": 5
+        "rate": 5,
+        "number": 2
       },
       {
         "name": "Siberian Khatru",
         "min_rating": 4.5,
         "max_rating": 4.75,
-        "rate": 4.625
+        "rate": 4.625,
+        "number": 3
       },
       {
         "name": "America",
         "min_rating": 4.25,
         "max_rating": 4.25,
-        "rate": 4.25
+        "rate": 4.25,
+        "number": 4
       }
     ],
     "like_percentage": 62.5,
@@ -9417,7 +9849,7 @@
     "minutes": 35,
     "image": "https://cdn.sonemic.net/i/600/w/240a2394f1073ac11f9bc7fdd8573ddb/7365245/nicolas-y-los-fumadores-como-pez-en-el-hielo-Cover-Art.jpg",
     "listened": true,
-    "rate": 4.65625,
+    "rate": 4.640625,
     "avg_rate": 4.5,
     "songs": [
       {
@@ -9465,8 +9897,8 @@
       {
         "name": "Triste Otra Vez",
         "min_rating": 4,
-        "max_rating": 4.25,
-        "rate": 4.125,
+        "max_rating": 4,
+        "rate": 4,
         "number": 7
       },
       {
@@ -10090,73 +10522,85 @@
         "name": "No Llores",
         "min_rating": 4.5,
         "max_rating": 4.75,
-        "rate": 4.625
+        "rate": 4.625,
+        "number": 1
       },
       {
         "name": "Luz",
         "min_rating": 5,
         "max_rating": 5.5,
-        "rate": 5.25
+        "rate": 5.25,
+        "number": 2
       },
       {
         "name": "Flawless",
         "min_rating": 3.75,
         "max_rating": 4,
-        "rate": 3.875
+        "rate": 3.875,
+        "number": 3
       },
       {
         "name": "Culto",
         "min_rating": 4.75,
         "max_rating": 4.75,
-        "rate": 4.75
+        "rate": 4.75,
+        "number": 4
       },
       {
         "name": "Wise Guys",
         "min_rating": 4.5,
         "max_rating": 4.75,
-        "rate": 4.625
+        "rate": 4.625,
+        "number": 5
       },
       {
         "name": "Hambre",
         "min_rating": 5.5,
         "max_rating": 5.5,
-        "rate": 5.5
+        "rate": 5.5,
+        "number": 6
       },
       {
         "name": "Zu-Rial",
         "min_rating": 4,
         "max_rating": 4.25,
-        "rate": 4.125
+        "rate": 4.125,
+        "number": 7
       },
       {
         "name": "Fresco & Sucio",
         "min_rating": 4.25,
         "max_rating": 4.25,
-        "rate": 4.25
+        "rate": 4.25,
+        "number": 8
       },
       {
         "name": "Unstoppable",
         "min_rating": 4.75,
         "max_rating": 4.75,
-        "rate": 4.75
+        "rate": 4.75,
+        "number": 9
       },
       {
         "name": "99",
         "min_rating": 5,
         "max_rating": 5,
-        "rate": 5
+        "rate": 5,
+        "number": 10
       },
       {
         "name": "Huellas",
         "min_rating": 4,
         "max_rating": 4.25,
-        "rate": 4.125
+        "rate": 4.125,
+        "number": 11
       },
       {
         "name": "Espejo",
         "min_rating": 5,
         "max_rating": 5.5,
-        "rate": 5.25
+        "rate": 5.25,
+        "number": 12
       }
     ],
     "like_percentage": 58.33333333333333,
@@ -10273,7 +10717,7 @@
         "number": 2
       },
       {
-        "name": "Peace Sells",
+        "name": "The Conjuring",
         "min_rating": 4.75,
         "max_rating": 4.75,
         "rate": 4.75,
@@ -10335,73 +10779,85 @@
         "name": "Bring Da Ruckus",
         "min_rating": 4.5,
         "max_rating": 4.5,
-        "rate": 4.5
+        "rate": 4.5,
+        "number": 1
       },
       {
         "name": "Shame on a Nigga",
         "min_rating": 4.5,
         "max_rating": 4.75,
-        "rate": 4.625
+        "rate": 4.625,
+        "number": 2
       },
       {
         "name": "Clan in da Front",
         "min_rating": 3.75,
         "max_rating": 4,
-        "rate": 3.875
+        "rate": 3.875,
+        "number": 3
       },
       {
         "name": "Wu Tang: 7th Chamber",
         "min_rating": 5,
         "max_rating": 5.5,
-        "rate": 5.25
+        "rate": 5.25,
+        "number": 4
       },
       {
         "name": "Can It be All so Simple",
         "min_rating": 4.75,
         "max_rating": 5,
-        "rate": 4.875
+        "rate": 4.875,
+        "number": 5
       },
       {
         "name": "Da Mystery of Chessboxin'",
         "min_rating": 4,
         "max_rating": 4.25,
-        "rate": 4.125
+        "rate": 4.125,
+        "number": 6
       },
       {
         "name": "Wu Tang Clan Ain't Nuthing ta Fuck Wit",
         "min_rating": 5,
         "max_rating": 5,
-        "rate": 5
+        "rate": 5,
+        "number": 7
       },
       {
         "name": "C.R.E.A.M",
         "min_rating": 5.5,
         "max_rating": 5.5,
-        "rate": 5.5
+        "rate": 5.5,
+        "number": 8
       },
       {
         "name": "Method Man",
         "min_rating": 4,
         "max_rating": 4,
-        "rate": 4
+        "rate": 4,
+        "number": 9
       },
       {
         "name": "Potect Ya Neck",
         "min_rating": 5,
         "max_rating": 5.5,
-        "rate": 5.25
+        "rate": 5.25,
+        "number": 10
       },
       {
         "name": "Tearz",
         "min_rating": 4.75,
         "max_rating": 5,
-        "rate": 4.875
+        "rate": 4.875,
+        "number": 11
       },
       {
         "name": "Wu Tang: 7th Chamber Part II",
         "min_rating": 4.5,
         "max_rating": 4.5,
-        "rate": 4.5
+        "rate": 4.5,
+        "number": 12
       }
     ],
     "like_percentage": 62.5,
@@ -10417,86 +10873,99 @@
     "minutes": 58,
     "image": "https://cdn.sonemic.net/i/600/w/319c9a1434459c05369ef12e48607886/14435518/green-day-american-idiot-Cover-Art.png",
     "listened": true,
-    "rate": 4.6635,
+    "rate": 4.653846153846154,
     "avg_rate": 4.5,
     "songs": [
       {
         "name": "American Idiot",
         "min_rating": 4.25,
         "max_rating": 4.5,
-        "rate": 4.375
+        "rate": 4.375,
+        "number": 1
       },
       {
         "name": "Jesus of Suburbia",
         "min_rating": 5.5,
         "max_rating": 5.5,
-        "rate": 5.5
+        "rate": 5.5,
+        "number": 2
       },
       {
         "name": "Holiday",
         "min_rating": 4.75,
         "max_rating": 5,
-        "rate": 4.875
+        "rate": 4.875,
+        "number": 3
       },
       {
         "name": "Boulevard of Broken Dreams",
         "min_rating": 4.75,
         "max_rating": 4.75,
-        "rate": 4.75
+        "rate": 4.75,
+        "number": 4
       },
       {
         "name": "Are We the Waiting",
         "min_rating": 4.25,
         "max_rating": 4.25,
-        "rate": 4.25
+        "rate": 4.25,
+        "number": 5
       },
       {
         "name": "St. Jimmy",
         "min_rating": 4.75,
         "max_rating": 5,
-        "rate": 4.875
+        "rate": 4.875,
+        "number": 6
       },
       {
         "name": "Give Me Novacaine",
         "min_rating": 4.5,
         "max_rating": 4.5,
-        "rate": 4.5
+        "rate": 4.5,
+        "number": 7
       },
       {
         "name": "She's a Rebel",
         "min_rating": 4,
-        "max_rating": 4.25,
-        "rate": 4.125
+        "max_rating": 4,
+        "rate": 4,
+        "number": 8
       },
       {
         "name": "Extraordinary Girl",
         "min_rating": 4.5,
         "max_rating": 4.75,
-        "rate": 4.625
+        "rate": 4.625,
+        "number": 9
       },
       {
         "name": "Letterbomb",
         "min_rating": 4.75,
         "max_rating": 5,
-        "rate": 4.875
+        "rate": 4.875,
+        "number": 10
       },
       {
         "name": "Wake me up When September Ends",
         "min_rating": 5.5,
         "max_rating": 5.5,
-        "rate": 5.5
+        "rate": 5.5,
+        "number": 11
       },
       {
         "name": "Homecomming",
         "min_rating": 4.5,
         "max_rating": 4.75,
-        "rate": 4.625
+        "rate": 4.625,
+        "number": 12
       },
       {
         "name": "Whatsername",
         "min_rating": 3.75,
         "max_rating": 3.75,
-        "rate": 3.75
+        "rate": 3.75,
+        "number": 13
       }
     ],
     "like_percentage": 57.69230769230769,
@@ -10560,5 +11029,1844 @@
     ],
     "like_percentage": 50,
     "duration": 42
+  },
+  {
+    "name": "Master of Reality",
+    "artist": "Black Sabbath",
+    "year": 1971,
+    "country": "Inglaterra",
+    "genre": "Heavy Metal, Doom Metal",
+    "main_genre": "Heavy Metal",
+    "minutes": 35,
+    "image": "https://cdn.sonemic.net/i/600/w/b25c16e17ef09edb59d50610c4362043/14495264/black-sabbath-master-of-reality-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.6607,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Sweet Leaf",
+        "min_rating": 3.75,
+        "max_rating": 4,
+        "rate": 3.875
+      },
+      {
+        "name": "After Forever",
+        "min_rating": 3.75,
+        "max_rating": 3.75,
+        "rate": 3.75
+      },
+      {
+        "name": "Children of the Grave",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5
+      },
+      {
+        "name": "Orchid",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5
+      },
+      {
+        "name": "Lord of this World",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625
+      },
+      {
+        "name": "Solitude",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5
+      },
+      {
+        "name": "Into the Void",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375
+      }
+    ],
+    "like_percentage": 50,
+    "duration": 35
+  },
+  {
+    "name": "Hounds of Love",
+    "artist": "Kate Bush",
+    "year": 1985,
+    "country": "Inglaterra",
+    "genre": "Art PopProgressive Pop",
+    "main_genre": "Pop",
+    "minutes": 47,
+    "image": "https://cdn.sonemic.net/i/600/w/b5bad9c16ff94f58ea5d566fb18121e3/12177980/kate-bush-hounds-of-love-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.6458,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Running up That Hill (A Deal With God)",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 1
+      },
+      {
+        "name": "Hounds of Love",
+        "min_rating": 3.75,
+        "max_rating": 4,
+        "rate": 3.875,
+        "number": 2
+      },
+      {
+        "name": "The Big Sky",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 3
+      },
+      {
+        "name": "Mother Stands for Confort",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 4
+      },
+      {
+        "name": "Cloudbusting",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 5
+      },
+      {
+        "name": "And Dream of Sheep",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 6
+      },
+      {
+        "name": "Under Ice",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 7
+      },
+      {
+        "name": "Waking The Witch",
+        "min_rating": 3.75,
+        "max_rating": 3.75,
+        "rate": 3.75,
+        "number": 8
+      },
+      {
+        "name": "Watching You Without Me",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 9
+      },
+      {
+        "name": "Jig of Life",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 10
+      },
+      {
+        "name": "Hello Earth",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 11
+      },
+      {
+        "name": "The Morning Fog",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 12
+      }
+    ],
+    "like_percentage": 62.5,
+    "duration": 47
+  },
+  {
+    "name": "Dummy",
+    "artist": "Portishead",
+    "year": 1994,
+    "country": "Inglaterra",
+    "genre": "Trip Hop, Acid Jazz, Dark Jazz",
+    "main_genre": "Rock New Wave 90s",
+    "minutes": 49,
+    "image": "https://cdn.sonemic.net/i/600/w/e9720fb52f95796fcc00ae56aff09d41/10069850/portishead-dummy-Cover-Art.png",
+    "listened": true,
+    "rate": 4.6477272727272725,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Mysterons",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 1
+      },
+      {
+        "name": "Sour Times",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 2
+      },
+      {
+        "name": "Strangers",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 3
+      },
+      {
+        "name": "Biscuit",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 4
+      },
+      {
+        "name": "It Could be Sweet",
+        "min_rating": 3.75,
+        "max_rating": 3.75,
+        "rate": 3.75,
+        "number": 5
+      },
+      {
+        "name": "Wandering Star",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 6
+      },
+      {
+        "name": "It's a Fire",
+        "min_rating": 3.75,
+        "max_rating": 3.75,
+        "rate": 3.75,
+        "number": 7
+      },
+      {
+        "name": "Numb",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 8
+      },
+      {
+        "name": "Roads",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 9
+      },
+      {
+        "name": "Pedestal",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5,
+        "number": 10
+      },
+      {
+        "name": "Glory Box",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 11
+      }
+    ],
+    "like_percentage": 59.090909090909086,
+    "duration": 49
+  },
+  {
+    "name": "This Is How Tomorrow Moves",
+    "artist": "Beabadoobee",
+    "year": 2024,
+    "country": "Inglaterra",
+    "genre": "Pop Rock, Singer-Songwriter, Alternative Rock",
+    "main_genre": "Pop",
+    "minutes": 42,
+    "image": "https://cdn.sonemic.net/i/600/w/49e55955f788d350916defbeb2bc3128/12101546/beabadoobee-this-is-how-tomorrow-moves-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.5893,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Take a Bite",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 1
+      },
+      {
+        "name": "California",
+        "min_rating": 3.75,
+        "max_rating": 3.75,
+        "rate": 3.75,
+        "number": 2
+      },
+      {
+        "name": "One Time",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 3
+      },
+      {
+        "name": "Real Man",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 4
+      },
+      {
+        "name": "Tie My Shoes",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 5
+      },
+      {
+        "name": "Girl Song",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 6
+      },
+      {
+        "name": "Comming Home",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 7
+      },
+      {
+        "name": "Ever Seen",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 8
+      },
+      {
+        "name": "A Cruel Affair",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25,
+        "number": 9
+      },
+      {
+        "name": "Post",
+        "min_rating": 3.75,
+        "max_rating": 4,
+        "rate": 3.875,
+        "number": 10
+      },
+      {
+        "name": "Beaches",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 11
+      },
+      {
+        "name": "Everything I Want",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 12
+      },
+      {
+        "name": "The Man Who Left Too Soon",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25,
+        "number": 13
+      },
+      {
+        "name": "This is How It Went",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 14
+      }
+    ],
+    "like_percentage": 42.85714285714286,
+    "duration": 42
+  },
+  {
+    "name": "Igor",
+    "artist": "Tyler, the Creator",
+    "year": 2019,
+    "country": "Estados Unidos",
+    "genre": "Neo-Soul, Alternative R&B, Experimental Hip Hop",
+    "main_genre": "Soul - Funk - R&B",
+    "minutes": 40,
+    "image": "https://cdn.sonemic.net/i/600/w/47500e0f64ec50b69a3b021a8d64557f/7574908/tyler-the-creator-igor-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.6136,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Igor's Theme",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25
+      },
+      {
+        "name": "Earfquake",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75
+      },
+      {
+        "name": "I Think",
+        "min_rating": 3.75,
+        "max_rating": 4,
+        "rate": 3.875
+      },
+      {
+        "name": "Running out of Time",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25
+      },
+      {
+        "name": "New Magic Wand",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25
+      },
+      {
+        "name": "A Boy is a Gun",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5
+      },
+      {
+        "name": "Puppet",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5
+      },
+      {
+        "name": "What's Good",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75
+      },
+      {
+        "name": "Gone Gone / Thank You",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625
+      },
+      {
+        "name": "I Don't Love You Anymore",
+        "min_rating": 4,
+        "max_rating": 4,
+        "rate": 4
+      },
+      {
+        "name": "Are We Still Friends?",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5
+      }
+    ],
+    "like_percentage": 54.54545454545455,
+    "duration": 40
+  },
+  {
+    "name": "The Aura",
+    "artist": "Beyond Creation",
+    "year": 2011,
+    "country": "Canada",
+    "genre": "Technical Death Metal, Progressive Metal",
+    "main_genre": "Death Metal New Wave",
+    "minutes": 53,
+    "image": "https://cdn.sonemic.net/i/600/w/cd6db924840bae71940c3cd06be4780b/3573204/beyond-creation-the-aura-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.6875,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "No Request for the Corrupted",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25,
+        "number": 1
+      },
+      {
+        "name": "Coexistence",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 2
+      },
+      {
+        "name": "Cromatic Horizont",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 3
+      },
+      {
+        "name": "Omnipresent Perception",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 4
+      },
+      {
+        "name": "Injestice Revelated",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 5
+      },
+      {
+        "name": "Le Detenteur",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 6
+      },
+      {
+        "name": "The Aura",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 7
+      },
+      {
+        "name": "Social Disability",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 8
+      },
+      {
+        "name": "Elevation Path",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5,
+        "number": 9
+      },
+      {
+        "name": "The Deported",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 10
+      }
+    ],
+    "like_percentage": 65,
+    "duration": 53
+  },
+  {
+    "name": "Things Fall Apart",
+    "artist": "The Roots",
+    "year": 1999,
+    "country": "Estados Unidos",
+    "genre": "East Coast Hip Hop, Boom Bap, Jazz Rap",
+    "main_genre": "Hip Hop Classic",
+    "minutes": 68,
+    "image": "https://cdn.sonemic.net/i/600/w/a5dc0f5987d8e33a15f84c0819fde9e7/7080441/the-roots-things-fall-apart-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.678571428571429,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Table of Contents Part I & II",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 1
+      },
+      {
+        "name": "The Next Movement",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 2
+      },
+      {
+        "name": "Step Into the Relm",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 3
+      },
+      {
+        "name": "The Spark",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 4
+      },
+      {
+        "name": "Dynamite!",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 5
+      },
+      {
+        "name": "Without a Doubt",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 6
+      },
+      {
+        "name": "Ain’t Sayin’ Nothin’ New",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 7
+      },
+      {
+        "name": "Double Trouble",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 8
+      },
+      {
+        "name": "Act Too (The Love of my Life)",
+        "min_rating": 3.75,
+        "max_rating": 4,
+        "rate": 3.875,
+        "number": 9
+      },
+      {
+        "name": "100% Dundee",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 10
+      },
+      {
+        "name": "Adrenaline",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 11
+      },
+      {
+        "name": "You Got Me",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 12
+      },
+      {
+        "name": "Don’t See Us",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 13
+      },
+      {
+        "name": "Act Force… The End?",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 14
+      }
+    ],
+    "like_percentage": 57.14285714285714,
+    "duration": 68
+  },
+  {
+    "name": "Goodbye Yellow Brick Road",
+    "artist": "Elton John",
+    "year": 1973,
+    "country": "Inglaterra",
+    "genre": "Piano Rock, Pop Rock",
+    "main_genre": "Rock Classic 70s",
+    "minutes": 77,
+    "image": "https://cdn.sonemic.net/i/600/w/e170112525eb2d733cc5b218622f99a3/1814964/elton-john-goodbye-yellow-brick-road-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.617647058823529,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Funeral for a Friend / Love Lies Bleeding",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 1
+      },
+      {
+        "name": "Candle in the Wind",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 2
+      },
+      {
+        "name": "Benny and the Jets",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5,
+        "number": 3
+      },
+      {
+        "name": "Goodbye Yellow Brick Road",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 4
+      },
+      {
+        "name": "This Song Has no Title",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5,
+        "number": 5
+      },
+      {
+        "name": "Gray Seal",
+        "min_rating": 4,
+        "max_rating": 4,
+        "rate": 4,
+        "number": 6
+      },
+      {
+        "name": "Jamaica Jerk-Off",
+        "min_rating": 3.75,
+        "max_rating": 3.75,
+        "rate": 3.75,
+        "number": 7
+      },
+      {
+        "name": "I've Seen That Movie Too",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 8
+      },
+      {
+        "name": "Sweet Painted Lady",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 9
+      },
+      {
+        "name": "The Ballad of Danny Bailey",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 10
+      },
+      {
+        "name": "Dirty Little Girl",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 11
+      },
+      {
+        "name": "All the Girls Love Alice",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25,
+        "number": 12
+      },
+      {
+        "name": "You Sister Can't Twist (But She Can Rock' n' Roll)",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 13
+      },
+      {
+        "name": "Saturday Night Alright",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 14
+      },
+      {
+        "name": "Roy Rogers",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5,
+        "number": 15
+      },
+      {
+        "name": "Social Disease",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5,
+        "number": 16
+      },
+      {
+        "name": "Harmony",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 17
+      }
+    ],
+    "like_percentage": 55.882352941176464,
+    "duration": 77
+  },
+  {
+    "name": "Human",
+    "artist": "Death",
+    "year": 1991,
+    "country": "Estados Unidos",
+    "genre": "Death Metal, Technical Death Metal",
+    "main_genre": "Death Metal Classic",
+    "minutes": 34,
+    "image": "https://cdn.sonemic.net/i/600/w/e41ca962d26afadec8d8ee6809652f07/2656313/death-human-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.7188,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Flattening of Emotions",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 1
+      },
+      {
+        "name": "Suicide Machine",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 2
+      },
+      {
+        "name": "Together as One",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 3
+      },
+      {
+        "name": "Secret Face",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 4
+      },
+      {
+        "name": "Lack of Comprehension",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 5
+      },
+      {
+        "name": "See through Dreams",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 6
+      },
+      {
+        "name": "Cosmic Sea",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 7
+      },
+      {
+        "name": "Vacant Planets",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 8
+      }
+    ],
+    "like_percentage": 68.75,
+    "duration": 34
+  },
+  {
+    "name": "The Chronic",
+    "artist": "Dr. Dre",
+    "year": 1992,
+    "country": "Estados Unidos",
+    "genre": "G-Funk, West Coast Hip Hop, Gangsta Rap",
+    "main_genre": "Hip Hop Classic",
+    "minutes": 63,
+    "image": "https://cdn.sonemic.net/i/600/w/8c0bda15b2afc39e26c1e86a59830511/12862346/dr-dre-the-chronic-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.6429,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "The Chronic (Intro)",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125
+      },
+      {
+        "name": "Fuck With Dre Day",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75
+      },
+      {
+        "name": "Let me Ride",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375
+      },
+      {
+        "name": "The Day the Niggaz Took Over",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75
+      },
+      {
+        "name": "Nuthin’ but a G’ Thang",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5
+      },
+      {
+        "name": "Deeez Nuuuts",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25
+      },
+      {
+        "name": "Lil’ Ghetto Boy",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25
+      },
+      {
+        "name": "A Nigga Witta Gun",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5
+      },
+      {
+        "name": "Ratatata",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875
+      },
+      {
+        "name": "Lyrical Gangbang",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375
+      },
+      {
+        "name": "High Powered",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75
+      },
+      {
+        "name": "Stranded on Death Row",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5
+      },
+      {
+        "name": "The Roach",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375
+      },
+      {
+        "name": "Bitches Ain’t Shit",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625
+      }
+    ],
+    "like_percentage": 53.57142857142857,
+    "duration": 63
+  },
+  {
+    "name": "Arise",
+    "artist": "Sepultura",
+    "year": 1991,
+    "country": "Brasil",
+    "genre": "Thrash Metal, Death Metal",
+    "main_genre": "Thrash Metal Classic",
+    "minutes": 47,
+    "image": "https://cdn.sonemic.net/i/600/w/bdaae1f1459ebbf3fcb686f587d025be/1840514/sepultura-arise-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.6875,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Arise",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 1
+      },
+      {
+        "name": "Dead Embryonic Cells",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5,
+        "number": 2
+      },
+      {
+        "name": "Desperate Cry",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 3
+      },
+      {
+        "name": "Murder",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 4
+      },
+      {
+        "name": "Subtraction",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 5
+      },
+      {
+        "name": "Altered State",
+        "min_rating": 3.75,
+        "max_rating": 4,
+        "rate": 3.875,
+        "number": 6
+      },
+      {
+        "name": "Under Siege",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 7
+      },
+      {
+        "name": "Meaningless Movements",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 8
+      },
+      {
+        "name": "Infected Voice",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 9
+      },
+      {
+        "name": "Orgasmatron",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 10
+      }
+    ],
+    "like_percentage": 60,
+    "duration": 47
+  },
+  {
+    "name": "Breaking Atoms",
+    "artist": "Main Source",
+    "year": 1991,
+    "country": "Estados Unidos",
+    "genre": "Boom Bap, Conscious Hip Hop, Jazz Rap",
+    "main_genre": "Hip Hop Classic",
+    "minutes": 47,
+    "image": "https://cdn.sonemic.net/i/600/w/0d1f098b7cc8c1eb70219139ccb61fd7/3266163/main-source-breaking-atoms-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.6477,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Snake Eyes",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5
+      },
+      {
+        "name": "Just Hangin’ Out",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625
+      },
+      {
+        "name": "Looking at the Front Door",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25
+      },
+      {
+        "name": "Large Profesor",
+        "min_rating": 3.75,
+        "max_rating": 4,
+        "rate": 3.875
+      },
+      {
+        "name": "Just a Friendly Game of Baseball",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875
+      },
+      {
+        "name": "Scratch & Kut",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375
+      },
+      {
+        "name": "Peace is not the Word to Play",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25
+      },
+      {
+        "name": "Vamos a Rapiar",
+        "min_rating": 4,
+        "max_rating": 4,
+        "rate": 4
+      },
+      {
+        "name": "He Got so Much Soul",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5
+      },
+      {
+        "name": "Live at the Barbeque",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25
+      },
+      {
+        "name": "Watch Roger do his Thing",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625
+      }
+    ],
+    "like_percentage": 50,
+    "duration": 47
+  },
+  {
+    "name": "Verdor",
+    "artist": "N Hardem",
+    "year": 2021,
+    "country": "Colombia",
+    "genre": "Abstract Hip Hop, Jazz Rap, Conscious Hip Hop",
+    "main_genre": "Hip Hop Hispano",
+    "minutes": 47,
+    "image": "https://cdn.sonemic.net/i/600/w/23e92336b2f057357ab8950090d3cc4b/8803028/n-hardem-verdor-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.6042,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Primera Fila",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 1
+      },
+      {
+        "name": "Apolo",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 2
+      },
+      {
+        "name": "Free Play Aka Orbe’",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 3
+      },
+      {
+        "name": "Volcan",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 4
+      },
+      {
+        "name": "Cantil",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 5
+      },
+      {
+        "name": "Na Su Zisi",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25,
+        "number": 6
+      },
+      {
+        "name": "Zaire 74",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 7
+      },
+      {
+        "name": "Virgo",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 8
+      },
+      {
+        "name": "Azucar",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 9
+      },
+      {
+        "name": "Quest",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5,
+        "number": 10
+      },
+      {
+        "name": "Inmune",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 11
+      },
+      {
+        "name": "Hannya aka Caracolito",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 12
+      }
+    ],
+    "like_percentage": 50,
+    "duration": 47
+  },
+  {
+    "name": "Life Beyond",
+    "artist": "Deathrow",
+    "year": 1992,
+    "country": "Alemania",
+    "genre": "Technical Thrash Metal, Thrash Metal",
+    "main_genre": "Thrash Metal Classic",
+    "minutes": 40,
+    "image": "https://cdn.sonemic.net/i/600/w/51ed0ce589b0445da4208eefed3a630e/3913268/deathrow-life-beyond-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.65,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Life Beyond",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 1
+      },
+      {
+        "name": "Behind the Closed Eyes",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 2
+      },
+      {
+        "name": "Towers in Darkness",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 3
+      },
+      {
+        "name": "Hidden Truth",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 4
+      },
+      {
+        "name": "Harlequin Mask",
+        "min_rating": 3.75,
+        "max_rating": 3.75,
+        "rate": 3.75,
+        "number": 5
+      },
+      {
+        "name": "Homosaphiens Superior",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 6
+      },
+      {
+        "name": "Suicide Arena",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 7
+      },
+      {
+        "name": "Reflected Mind",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25,
+        "number": 8
+      },
+      {
+        "name": "The Remembrance",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 9
+      },
+      {
+        "name": "Deathrow",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 10
+      }
+    ],
+    "like_percentage": 55,
+    "duration": 40
+  },
+  {
+    "name": "Hold It Down",
+    "artist": "Das EFX",
+    "year": 1995,
+    "country": "Estados Unidos",
+    "genre": "East Coast Hip Hop, Boom Bap",
+    "main_genre": "Hip Hop Classic",
+    "minutes": 70,
+    "image": "https://cdn.sonemic.net/i/600/w/327e77656a0e06ea597997f7b45e5e52/4976355/das-efx-hold-it-down-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.632352941176471,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "No Diggety",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25,
+        "number": 1
+      },
+      {
+        "name": "Knockin’ Niggaz Off",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 2
+      },
+      {
+        "name": "Here We Go",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 3
+      },
+      {
+        "name": "Real Hip-Hop",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 4
+      },
+      {
+        "name": "Here It Is",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 5
+      },
+      {
+        "name": "Microphone Master",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 6
+      },
+      {
+        "name": "40 & a Blunt",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 7
+      },
+      {
+        "name": "Buck Buck",
+        "min_rating": 3.75,
+        "max_rating": 4,
+        "rate": 3.875,
+        "number": 8
+      },
+      {
+        "name": "Can’t Have Nuttin’",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 9
+      },
+      {
+        "name": "Alright",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 10
+      },
+      {
+        "name": "Hold It Down",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 11
+      },
+      {
+        "name": "Dedicated",
+        "min_rating": 3.75,
+        "max_rating": 3.75,
+        "rate": 3.75,
+        "number": 12
+      },
+      {
+        "name": "Ready to Rock Rough Rhymes",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 13
+      },
+      {
+        "name": "Represent The Real",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 14
+      },
+      {
+        "name": "Cummin’ Thru",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 15
+      },
+      {
+        "name": "Hardcore Rap Act",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 16
+      },
+      {
+        "name": "Bad News",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 17
+      }
+    ],
+    "like_percentage": 50,
+    "duration": 70
+  },
+  {
+    "name": "Spiderland",
+    "artist": "Slint",
+    "year": 1991,
+    "country": "Estados Unidos",
+    "genre": "Post-RockPost-HardcoreMath Rock",
+    "main_genre": "Rock New Wave 90s",
+    "minutes": 40,
+    "image": "https://cdn.sonemic.net/i/600/w/bd09421e69e4bc489eec86329627f9c5/12423124/slint-spiderland-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.6458,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Breadcrumb Tail",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25
+      },
+      {
+        "name": "Nosferatu Man",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75
+      },
+      {
+        "name": "Don, Aman",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375
+      },
+      {
+        "name": "Washer",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625
+      },
+      {
+        "name": "For Dinner…",
+        "min_rating": 4,
+        "max_rating": 4,
+        "rate": 4
+      },
+      {
+        "name": "Good Morning, Capitan",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875
+      }
+    ],
+    "like_percentage": 58.33333333333333,
+    "duration": 40
+  },
+  {
+    "name": "Either / Or",
+    "artist": "Elliott Smith",
+    "year": 1997,
+    "country": "Estados Unidos",
+    "genre": "Indie Folk, Indie Pop, Folk Rock",
+    "main_genre": "Rock New Wave 90s",
+    "minutes": 37,
+    "image": "https://cdn.sonemic.net/i/600/w/055df1bde7ea4fc45cf695f9d5810b3c/12928022/elliott-smith-either-or-Cover-Art.png",
+    "listened": true,
+    "rate": 4.604166666666667,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Speed Trails",
+        "min_rating": 4,
+        "max_rating": 4,
+        "rate": 4,
+        "number": 1
+      },
+      {
+        "name": "Alameda",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25,
+        "number": 2
+      },
+      {
+        "name": "The Ballad of Big Nothing",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 3
+      },
+      {
+        "name": "Between the Bars",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5,
+        "number": 4
+      },
+      {
+        "name": "Pictures of Me",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 5
+      },
+      {
+        "name": "No Name No 5",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 6
+      },
+      {
+        "name": "Rose Parade",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 7
+      },
+      {
+        "name": "Punch and Judy",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375,
+        "number": 8
+      },
+      {
+        "name": "Angeles",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 9
+      },
+      {
+        "name": "Cupid’s Trick",
+        "min_rating": 3.75,
+        "max_rating": 4,
+        "rate": 3.875,
+        "number": 10
+      },
+      {
+        "name": "2:45 am",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 11
+      },
+      {
+        "name": "Say Yes",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 12
+      }
+    ],
+    "like_percentage": 50,
+    "duration": 37
+  },
+  {
+    "name": "Disintegration",
+    "artist": "The Cure",
+    "year": 1989,
+    "country": "Inglaterra",
+    "genre": "Gothic Rock, Post-Punk",
+    "main_genre": "Rock New Wage 80s",
+    "minutes": 73,
+    "image": "https://cdn.sonemic.net/i/600/w/b56a070ad027b23dace9e24102ae5da9/7272164/the-cure-disintegration-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.489166666666667,
+    "avg_rate": 4,
+    "songs": [
+      {
+        "name": "Plain Song",
+        "min_rating": 4.24,
+        "max_rating": 4.5,
+        "rate": 4.37,
+        "number": 1
+      },
+      {
+        "name": "Pictures of You",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 2
+      },
+      {
+        "name": "Closedown",
+        "min_rating": 4,
+        "max_rating": 4,
+        "rate": 4,
+        "number": 3
+      },
+      {
+        "name": "Love Song",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 4
+      },
+      {
+        "name": "Last Dance",
+        "min_rating": 3.75,
+        "max_rating": 3.75,
+        "rate": 3.75,
+        "number": 5
+      },
+      {
+        "name": "Lullaby",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 6
+      },
+      {
+        "name": "Fascination Street",
+        "min_rating": 4.25,
+        "max_rating": 4.25,
+        "rate": 4.25,
+        "number": 7
+      },
+      {
+        "name": "Prayers for Rain",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 8
+      },
+      {
+        "name": "The Same Deep Water as You",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 9
+      },
+      {
+        "name": "Disintegration",
+        "min_rating": 3.75,
+        "max_rating": 4,
+        "rate": 3.875,
+        "number": 10
+      },
+      {
+        "name": "Homesick",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
+        "number": 11
+      },
+      {
+        "name": "Untitled",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 12
+      }
+    ],
+    "like_percentage": 45.83333333333333,
+    "duration": 73
+  },
+  {
+    "name": "Laughing Stock",
+    "artist": "Talk Talk",
+    "year": 1991,
+    "country": "Inglaterra",
+    "genre": "Post-Rock, Experimental Rock, Jazz-Rock",
+    "main_genre": "Rock New Wave 90s",
+    "minutes": 43,
+    "image": "https://cdn.sonemic.net/i/600/w/f189e64f8a9dd9b0f06d527201579e30/14486805/talk-talk-laughing-stock-Cover-Art.jpg",
+    "listened": true,
+    "rate": 4.6042,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Myrrhman",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375
+      },
+      {
+        "name": "Ascension Day",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75
+      },
+      {
+        "name": "After the Flood",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875
+      },
+      {
+        "name": "Tap Head",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75
+      },
+      {
+        "name": "New Grass",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5
+      },
+      {
+        "name": "Runeii",
+        "min_rating": 4.25,
+        "max_rating": 4.5,
+        "rate": 4.375
+      }
+    ],
+    "like_percentage": 58.33333333333333,
+    "duration": 43
+  },
+  {
+    "name": "Unquestionable Presence",
+    "artist": "Atheist",
+    "year": 1991,
+    "country": "Estados Unidos",
+    "genre": "Technical Death Metal, Progressive Metal",
+    "main_genre": "Death Metal Classic",
+    "minutes": 32,
+    "image": "https://cdn.sonemic.net/i/600/w/dcebc61c2d7bd6291dc3e2d2c209f912/2656494/atheist-unquestionable-presence-Cover-Art.jpgß",
+    "listened": true,
+    "rate": 4.71875,
+    "avg_rate": 4.5,
+    "songs": [
+      {
+        "name": "Mother Man",
+        "min_rating": 4,
+        "max_rating": 4.25,
+        "rate": 4.125,
+        "number": 1
+      },
+      {
+        "name": "Unquestionable Presence",
+        "min_rating": 4,
+        "max_rating": 4,
+        "rate": 4,
+        "number": 2
+      },
+      {
+        "name": "Your Life’s Retribution",
+        "min_rating": 4.75,
+        "max_rating": 4.75,
+        "rate": 4.75,
+        "number": 3
+      },
+      {
+        "name": "Enthralled in Essence",
+        "min_rating": 4.5,
+        "max_rating": 4.75,
+        "rate": 4.625,
+        "number": 4
+      },
+      {
+        "name": "An Incarnation’s Dream",
+        "min_rating": 5.5,
+        "max_rating": 5.5,
+        "rate": 5.5,
+        "number": 5
+      },
+      {
+        "name": "The Formative Years",
+        "min_rating": 4.5,
+        "max_rating": 4.5,
+        "rate": 4.5,
+        "number": 6
+      },
+      {
+        "name": "Brains",
+        "min_rating": 5,
+        "max_rating": 5.5,
+        "rate": 5.25,
+        "number": 7
+      },
+      {
+        "name": "And The Psychic Saw",
+        "min_rating": 5,
+        "max_rating": 5,
+        "rate": 5,
+        "number": 8
+      }
+    ],
+    "like_percentage": 62.5,
+    "duration": 32
   }
 ]
