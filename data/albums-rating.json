@@ -1315,7 +1315,7 @@
         "number": 12
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Imaginal Disk",
@@ -3167,7 +3167,7 @@
         }
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Sgt. Peppers Lonely Heart Club Band",
@@ -3551,7 +3551,7 @@
         }
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Innervisions",
@@ -5252,7 +5252,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Traitor",
@@ -5260,7 +5261,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Drivers License",
@@ -5268,7 +5270,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "1 Step Forward, 3 Steps Back",
@@ -5276,7 +5279,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Deja Vu",
@@ -5284,7 +5288,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 5
       },
       {
         "name": "Good 4 U",
@@ -5292,7 +5297,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 6
       },
       {
         "name": "Enough for You",
@@ -5300,7 +5306,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Happier",
@@ -5308,7 +5315,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Jealousy Jealousy",
@@ -5316,7 +5324,8 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 9
       },
       {
         "name": "Favorite Crime",
@@ -5324,7 +5333,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 10
       },
       {
         "name": "Hope Ur OK",
@@ -5332,7 +5342,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 11
       }
     ],
     "listened": true
@@ -5356,7 +5367,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "Los Libros de la Buena Memoria",
@@ -5364,7 +5376,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Alarma Entre los Angeles",
@@ -5372,7 +5385,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 3
       },
       {
         "name": "Que Ves en el Cielo",
@@ -5380,7 +5394,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 4
       },
       {
         "name": "Ruido de Magia",
@@ -5388,7 +5403,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Docientos Años",
@@ -5396,7 +5412,8 @@
         "range": {
           "low": 3.5,
           "high": 3.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Niño Condenado",
@@ -5404,7 +5421,8 @@
         "range": {
           "low": 3.75,
           "high": 4
-        }
+        },
+        "number": 7
       },
       {
         "name": "Las Golondrinas de Plaza de Mayo",
@@ -5412,7 +5430,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 8
       }
     ],
     "listened": false
@@ -5839,7 +5858,7 @@
         }
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "¿A dónde vamos?",
@@ -5860,7 +5879,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "No Termino",
@@ -5868,7 +5888,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 2
       },
       {
         "name": "En Coma",
@@ -5876,7 +5897,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "Al Aire",
@@ -5884,7 +5906,8 @@
         "range": {
           "low": 4,
           "high": 4.25
-        }
+        },
+        "number": 4
       },
       {
         "name": "De Cero",
@@ -5892,7 +5915,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 5
       },
       {
         "name": "Primeras Veces",
@@ -5900,7 +5924,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "No Hay más que Hablar",
@@ -5908,7 +5933,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Enamórate de alguien más",
@@ -5916,7 +5942,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 8
       },
       {
         "name": "Date la Vuelta",
@@ -5924,7 +5951,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 9
       },
       {
         "name": "Idiota",
@@ -5932,7 +5960,8 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 10
       },
       {
         "name": "Bajo la Mesa",
@@ -5940,7 +5969,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 11
       },
       {
         "name": "Nunca te Olvide",
@@ -5948,7 +5978,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 12
       },
       {
         "name": "Mi Pesadilla",
@@ -5956,7 +5987,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 13
       },
       {
         "name": "Simplemente Pasan",
@@ -5964,7 +5996,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 14
       }
     ],
     "listened": true
@@ -5988,7 +6021,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 1
       },
       {
         "name": "Tell Slater not to Wash His Dick",
@@ -5996,7 +6030,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 2
       },
       {
         "name": "Braile (For Stevie Wonder's Eyes Only)",
@@ -6004,7 +6039,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 3
       },
       {
         "name": "A Lot Like Vegas",
@@ -6012,7 +6048,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 4
       },
       {
         "name": "Black & Blue",
@@ -6020,7 +6057,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 5
       },
       {
         "name": "Slow Dance",
@@ -6028,7 +6066,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 6
       },
       {
         "name": "Licor & Lost Love",
@@ -6036,7 +6075,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 7
       },
       {
         "name": "Medusa (I Used to )",
@@ -6044,7 +6084,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 8
       },
       {
         "name": "Fiveteen Fanthoms Counting",
@@ -6052,7 +6093,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 9
       },
       {
         "name": "Off The Hezay",
@@ -6060,7 +6102,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 10
       }
     ],
     "listened": false
@@ -6084,7 +6127,8 @@
         "range": {
           "low": 4.5,
           "high": 4.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "Fallen Angel",
@@ -6092,7 +6136,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Another Red Nightmare",
@@ -6100,7 +6145,8 @@
         "range": {
           "low": 4.5,
           "high": 4.75
-        }
+        },
+        "number": 3
       },
       {
         "name": "Providence",
@@ -6108,7 +6154,8 @@
         "range": {
           "low": 3,
           "high": 3.25
-        }
+        },
+        "number": 4
       },
       {
         "name": "Starless",
@@ -6116,7 +6163,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 5
       }
     ],
     "listened": false
@@ -6140,7 +6188,8 @@
         "range": {
           "low": 5.5,
           "high": 5.5
-        }
+        },
+        "number": 1
       },
       {
         "name": "No Guilty",
@@ -6148,7 +6197,8 @@
         "range": {
           "low": 4.75,
           "high": 5
-        }
+        },
+        "number": 2
       },
       {
         "name": "Here Comes the Moon",
@@ -6156,7 +6206,8 @@
         "range": {
           "low": 4.25,
           "high": 4.25
-        }
+        },
+        "number": 3
       },
       {
         "name": "Soft Hearted Hanna",
@@ -6164,7 +6215,8 @@
         "range": {
           "low": 4,
           "high": 4
-        }
+        },
+        "number": 4
       },
       {
         "name": "Blow Away",
@@ -6172,7 +6224,8 @@
         "range": {
           "low": 3.75,
           "high": 3.75
-        }
+        },
+        "number": 5
       },
       {
         "name": "Faster",
@@ -6180,7 +6233,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 6
       },
       {
         "name": "Dark Sweet Lady",
@@ -6188,7 +6242,8 @@
         "range": {
           "low": 4.25,
           "high": 4.5
-        }
+        },
+        "number": 7
       },
       {
         "name": "Your Love is Forever",
@@ -6196,7 +6251,8 @@
         "range": {
           "low": 4.75,
           "high": 4.75
-        }
+        },
+        "number": 8
       },
       {
         "name": "Soft Touch",
@@ -6204,7 +6260,8 @@
         "range": {
           "low": 5,
           "high": 5
-        }
+        },
+        "number": 9
       },
       {
         "name": "If you Belive",
@@ -6212,10 +6269,11 @@
         "range": {
           "low": 5,
           "high": 5.5
-        }
+        },
+        "number": 10
       }
     ],
-    "listened": false
+    "listened": true
   },
   {
     "name": "Led Zeppelin III",
@@ -10988,43 +11046,50 @@
         "name": "The Day Begins",
         "min_rating": 4.5,
         "max_rating": 4.5,
-        "rate": 4.5
+        "rate": 4.5,
+        "number": 1
       },
       {
         "name": "Dawn: Dawn is a Feeling",
         "min_rating": 5,
         "max_rating": 5,
-        "rate": 5
+        "rate": 5,
+        "number": 2
       },
       {
         "name": "The Morning: Another Morning",
         "min_rating": 4,
         "max_rating": 4.25,
-        "rate": 4.125
+        "rate": 4.125,
+        "number": 3
       },
       {
         "name": "Lunch Break: Peak Hour",
         "min_rating": 4.25,
         "max_rating": 4.5,
-        "rate": 4.375
+        "rate": 4.375,
+        "number": 4
       },
       {
         "name": "The Afternoon",
         "min_rating": 5,
         "max_rating": 5.5,
-        "rate": 5.25
+        "rate": 5.25,
+        "number": 5
       },
       {
         "name": "Evening",
         "min_rating": 3.75,
         "max_rating": 4,
-        "rate": 3.875
+        "rate": 3.875,
+        "number": 6
       },
       {
         "name": "The Night",
         "min_rating": 5.5,
         "max_rating": 5.5,
-        "rate": 5.5
+        "rate": 5.5,
+        "number": 7
       }
     ],
     "like_percentage": 50,
@@ -11225,52 +11290,52 @@
         "number": 3
       },
       {
-        "name": "Biscuit",
-        "min_rating": 4.75,
-        "max_rating": 5,
-        "rate": 4.875,
-        "number": 4
-      },
-      {
         "name": "It Could be Sweet",
         "min_rating": 3.75,
         "max_rating": 3.75,
         "rate": 3.75,
-        "number": 5
+        "number": 4
       },
       {
         "name": "Wandering Star",
         "min_rating": 4.5,
         "max_rating": 4.5,
         "rate": 4.5,
-        "number": 6
+        "number": 5
       },
       {
         "name": "It's a Fire",
         "min_rating": 3.75,
         "max_rating": 3.75,
         "rate": 3.75,
-        "number": 7
+        "number": 6
       },
       {
         "name": "Numb",
         "min_rating": 4.75,
         "max_rating": 4.75,
         "rate": 4.75,
-        "number": 8
+        "number": 7
       },
       {
         "name": "Roads",
         "min_rating": 5,
         "max_rating": 5.5,
         "rate": 5.25,
-        "number": 9
+        "number": 8
       },
       {
         "name": "Pedestal",
         "min_rating": 5,
         "max_rating": 5,
         "rate": 5,
+        "number": 9
+      },
+      {
+        "name": "Biscuit",
+        "min_rating": 4.75,
+        "max_rating": 5,
+        "rate": 4.875,
         "number": 10
       },
       {

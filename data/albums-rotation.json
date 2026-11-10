@@ -5,12 +5,12 @@
     "year": 1979,
     "country": "Inglaterra",
     "genre": "Rock Opera, Art Rock",
-    "pending_listens": 4,
+    "pending_listens": 3,
     "main_genre": "Rock Classic 70s",
     "minutes": 81,
-    "remaining": 324,
+    "remaining": 243,
     "image": "https://cdn.sonemic.net/i/600/w/49e195fb7c63c079d3cd4e1bd7c1fbcd/11169029/pink-floyd-the-wall-Cover-Art.png",
-    "listened": false
+    "listened": true
   },
   {
     "name": "The Stones Roses",
@@ -44,12 +44,12 @@
     "year": 2015,
     "country": "Australia",
     "genre": "Psychedelic Pop, Synthpop, Neo-Psychedelia",
-    "pending_listens": 4,
+    "pending_listens": 3,
     "main_genre": "Rock New Wave 10's",
     "minutes": 51,
-    "remaining": 204,
+    "remaining": 153,
     "image": "https://cdn.sonemic.net/i/600/w/ea06dc0cd47d5efbed799db833130eaf/14551636/tame-impala-currents-Cover-Art.png",
-    "listened": false
+    "listened": true
   },
   {
     "name": "You don't mess around with Jim",
@@ -70,12 +70,12 @@
     "year": 1972,
     "country": "Inglaterra",
     "genre": "Hard Rock, Heavy Metal, Blues Rock",
-    "pending_listens": 4,
+    "pending_listens": 3,
     "main_genre": "Heavy Metal",
     "minutes": 38,
-    "remaining": 152,
+    "remaining": 114,
     "image": "https://cdn.sonemic.net/i/600/w/46e92462783847b912739ec0c0a8c1ef/14061624/deep-purple-machine-head-Cover-Art.jpg",
-    "listened": false
+    "listened": true
   },
   {
     "name": "Use Your Illusion I",
@@ -83,12 +83,12 @@
     "year": 1991,
     "country": "Estados Unidos",
     "genre": "Hard Rock, Blues Rock",
-    "pending_listens": 5,
+    "pending_listens": 4,
     "main_genre": "Glam Metal",
     "minutes": 75,
-    "remaining": 375,
+    "remaining": 300,
     "image": "https://cdn.sonemic.net/i/600/w/39d68bc902eb8adbb88ba8e96849d6b1/6439703/guns-n-roses-use-your-illusion-i-Cover-Art.jpg",
-    "listened": false
+    "listened": true
   },
   {
     "name": "Ride The Lightning",
@@ -96,12 +96,12 @@
     "year": 1984,
     "country": "Estados Unidos",
     "genre": "Thrash Metal, Heavy Metal",
-    "pending_listens": 4,
+    "pending_listens": 3,
     "main_genre": "Thrash Metal Classic",
     "minutes": 48,
-    "remaining": 192,
+    "remaining": 144,
     "image": "https://cdn.sonemic.net/i/600/w/8bb02f881f106ac6c8eee5d470ed8803/10821765/metallica-ride-the-lightning-Cover-Art.jpg",
-    "listened": false
+    "listened": true
   },
   {
     "name": "The Sound of Perseverance",
@@ -109,12 +109,12 @@
     "year": 1998,
     "country": "Estados Unidos",
     "genre": "Technical Death Metal, Progressive Metal, Melodic Death Metal",
-    "pending_listens": 4,
+    "pending_listens": 3,
     "main_genre": "Death Metal Classic",
     "minutes": 56,
-    "remaining": 224,
+    "remaining": 168,
     "image": "https://cdn.sonemic.net/i/600/w/09aa0ca4ded323eaa16189b1e93584bc/2586089/death-the-sound-of-perseverance-Cover-Art.jpg",
-    "listened": false
+    "listened": true
   },
   {
     "name": "Avenged Sevenfold",
@@ -226,11 +226,11 @@
     "year": 1990,
     "country": "Canada",
     "genre": "Thrash Metal, Technical Thrash Metal",
-    "pending_listens": 4,
+    "pending_listens": 3,
     "main_genre": "Thrash Metal Classic",
     "minutes": 44,
-    "remaining": 176,
+    "remaining": 132,
     "image": "https://cdn.sonemic.net/i/600/w/6263fbdbd9bdb9916158a9be5083b91f/2475208/annihilator-never-neverland-Cover-Art.jpg",
-    "listened": false
+    "listened": true
   }
 ]
