@@ -1,5 +1,53 @@
 // Music Collection App - Main JavaScript
 
+// Opciones de "Género Principal" al agregar un vinilo o un álbum en rotación
+const MAIN_GENRES = [
+    'Rock Classic 60s',
+    'Rock Classic 70s',
+    'Rock New Wage 80s',
+    'Rock New Wave 90s',
+    'Rock New Wave 00s',
+    "Rock New Wave 10's",
+    'Rock Prog Classic',
+    'Folk Classic',
+    'Rock Clasico Hispano',
+    'Rock New Wave Hispano',
+    'Punk Rock',
+    'Post-punk - Dream Pop - New Wave',
+    'Soul - Funk - R&B',
+    'Heavy Metal',
+    'Glam Metal',
+    'Thrash Metal Classic',
+    'Death Metal Classic',
+    'Black Metal',
+    'Power Metal',
+    'Guitar Master',
+    'Neo Prog - Metal Prog',
+    'Alternative Metal',
+    'Metalcore',
+    'Deathcore',
+    'Death Metal New Wave',
+    'Thrash Metal New Wave',
+    'Hip Hop Classic',
+    'Hip Hop New Wave',
+    'Hip Hop Hispano',
+    'Folklore Hispano',
+    'Balada',
+    'Pop Classic',
+    'Pop',
+    'ska',
+    'Roots Reggae',
+    'Reggae Hispano',
+    'Reggaeton',
+    'Salsa',
+    'Electronica',
+    'Jazz',
+    'Trip Hop',
+    'New R&B',
+    'Post-Rock',
+    'Cumbia'
+];
+
 class MusicApp {
     constructor() {
         this.ratingsData = [];
@@ -1502,7 +1550,9 @@ class MusicApp {
             return matchesSearch && matchesGenre && matchesCountry && matchesColor && matchesStatus && matchesDecade;
         });
 
-        if (sortBy === 'rating') {
+        if (sortBy === 'release_date') {
+            filtered.sort((a, b) => this.getReleaseDateSortKey(a) - this.getReleaseDateSortKey(b));
+        } else if (sortBy === 'rating') {
             filtered.sort((a, b) => (b.rate || 0) - (a.rate || 0));
         } else if (sortBy === 'year') {
             filtered.sort((a, b) => (parseInt(a.year) || 0) - (parseInt(b.year) || 0));
@@ -1521,6 +1571,17 @@ class MusicApp {
             const card = this.createVinylCard(album, index + 1);
             container.appendChild(card);
         });
+    }
+
+    // Convierte release_date (DD/MM/YYYY) en un número YYYYMMDD para ordenar.
+    // Si no hay fecha válida, usa solo el año para que quede al inicio de ese año.
+    getReleaseDateSortKey(album) {
+        const match = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec((album.release_date || '').trim());
+        if (match) {
+            const [, day, month, year] = match;
+            return parseInt(year) * 10000 + parseInt(month) * 100 + parseInt(day);
+        }
+        return (parseInt(album.year) || 0) * 10000;
     }
 
     renderVinylStats() {
@@ -1756,6 +1817,7 @@ class MusicApp {
                 <div class="top-album-artist">${album.artist}</div>
                 <div class="top-album-meta">
                     <span class="top-album-year">${album.year || ''}</span>
+                    ${album.release_date ? `<span class="top-album-release-date">📅 ${album.release_date}</span>` : ''}
                     ${album.country ? `<span class="top-album-country">${album.country}</span>` : ''}
                     ${album.main_genre ? `<span class="top-album-genre">${album.main_genre}</span>` : ''}
                 </div>
@@ -1860,6 +1922,14 @@ class MusicApp {
                         <button id="change-vinyl-status-btn" class="change-status-button">Cambiar Estado</button>
                     </div>
                 </div>
+                <div class="vinyl-status-section">
+                    <h3>Cambiar Color del Vinilo</h3>
+                    <div class="status-selector">
+                        <input type="text" id="vinyl-color-input" class="status-select color-input" list="vinyl-color-options" placeholder="Escribe o elige un color">
+                        <datalist id="vinyl-color-options"></datalist>
+                        <button id="change-vinyl-color-btn" class="change-status-button">Cambiar Color</button>
+                    </div>
+                </div>
             `;
         }
 
@@ -1939,6 +2009,33 @@ class MusicApp {
                     this.changeVinylStatus(album, statusSelect.value);
                 });
             }
+
+            const changeColorBtn = document.getElementById('change-vinyl-color-btn');
+            const colorInput = document.getElementById('vinyl-color-input');
+            const colorOptions = document.getElementById('vinyl-color-options');
+
+            if (changeColorBtn && colorInput && colorOptions) {
+                colorInput.value = album.vinyl_color || '';
+
+                // Sugerencias: colores del formulario de alta + los que ya existen en la colección
+                const presetColors = Array.from(document.querySelectorAll('#vinyl-color option')).map(o => o.value);
+                const existingColors = this.vinylData.map(v => v.vinyl_color).filter(Boolean);
+                [...new Set([...presetColors, ...existingColors])]
+                    .sort((a, b) => a.localeCompare(b))
+                    .forEach(color => {
+                        const option = document.createElement('option');
+                        option.value = color;
+                        colorOptions.appendChild(option);
+                    });
+
+                changeColorBtn.addEventListener('click', () => {
+                    if (!this.isAdmin) {
+                        alert('Debes iniciar sesión para realizar esta acción');
+                        return;
+                    }
+                    this.changeVinylColor(album, colorInput.value.trim());
+                });
+            }
         }
 
         // Add event listeners for edit song rating buttons if it's a rated album
@@ -1986,6 +2083,43 @@ class MusicApp {
         }
 
         console.log('✅ Estado de vinilo actualizado exitosamente');
+    }
+
+    async changeVinylColor(album, newColor) {
+        if (!newColor) {
+            alert('Escribe o elige un color');
+            return;
+        }
+        if (newColor === album.vinyl_color) {
+            return;
+        }
+        if (!confirm(`¿Estás seguro de que quieres cambiar el color de "${album.name}" a "${newColor}"?`)) {
+            return;
+        }
+
+        album.vinyl_color = newColor;
+
+        console.log(`🎨 Cambiando color de vinilo "${album.name}" a "${newColor}"`);
+
+        await this.saveVinylData();
+
+        // Re-render vinyl section (tarjetas y contadores negro/color)
+        this.renderVinyl();
+
+        // Actualizar el valor de "Color" en el modal
+        const statItems = document.querySelectorAll('.modal-stats .stat-item');
+        for (const statItem of statItems) {
+            const label = statItem.querySelector('.stat-label');
+            if (label && label.textContent === 'Color') {
+                const value = statItem.querySelector('.stat-value');
+                if (value) {
+                    value.textContent = newColor;
+                }
+                break;
+            }
+        }
+
+        console.log('✅ Color de vinilo actualizado exitosamente');
     }
 
     async saveVinylData() {
@@ -2543,7 +2677,7 @@ class MusicApp {
         document.getElementById('vinyl-year').value = '';
         document.getElementById('vinyl-release-date').value = '';
         document.getElementById('vinyl-country').value = '';
-        document.getElementById('vinyl-main-genre').value = '';
+        this.populateMainGenreSelect('vinyl-main-genre');
         document.getElementById('vinyl-genre').value = '';
         document.getElementById('vinyl-color').value = 'Negro';
         document.getElementById('vinyl-status').value = 'No Escuchado';
@@ -2621,6 +2755,28 @@ class MusicApp {
         alert(`¡Vinilo "${name}" agregado exitosamente!`);
     }
 
+    // Llena un select de "Género Principal" con la lista fija y lo deja sin selección
+    populateMainGenreSelect(selectId) {
+        const select = document.getElementById(selectId);
+        if (!select) return;
+
+        if (select.options.length === 0) {
+            const placeholder = document.createElement('option');
+            placeholder.value = '';
+            placeholder.textContent = 'Selecciona un género';
+            select.appendChild(placeholder);
+
+            MAIN_GENRES.forEach(genre => {
+                const option = document.createElement('option');
+                option.value = genre;
+                option.textContent = genre;
+                select.appendChild(option);
+            });
+        }
+
+        select.value = '';
+    }
+
     // Add Rotation Album Modal Methods
     openAddRotationModal() {
         const modal = document.getElementById('add-rotation-modal');
@@ -2631,7 +2787,7 @@ class MusicApp {
         document.getElementById('rotation-year').value = '';
         document.getElementById('rotation-country').value = '';
         document.getElementById('rotation-genre').value = '';
-        document.getElementById('rotation-main-genre').value = '';
+        this.populateMainGenreSelect('rotation-main-genre');
         document.getElementById('rotation-pending-listens').value = '1';
         document.getElementById('rotation-minutes').value = '';
         document.getElementById('rotation-image').value = '';
@@ -2911,7 +3067,7 @@ class MusicApp {
             '.edit-song-rating-btn, .rotation-btn, .rate-album-btn, .add-vinyl-btn, .add-rotation-btn, ' +
             '.edit-song-rating-button, .save-song-rating-button, .save-vinyl-button, .save-rotation-btn, ' +
             '.listened-status, .reset-listened-btn, .reset-rotation-listened-btn, .change-status-button, ' +
-            '#edit-goals-btn, #save-goals-btn, #change-vinyl-status-btn'
+            '#edit-goals-btn, #save-goals-btn, #change-vinyl-status-btn, #change-vinyl-color-btn'
         );
         writeActions.forEach(btn => {
             btn.disabled = !this.isAdmin;

@@ -188,7 +188,8 @@
                         <option value="No Escuchado">No Escuchado</option>
                     </select>
                     <select id="sort-vinyl">
-                        <option value="year" selected>Por Año</option>
+                        <option value="release_date" selected>Por Fecha de Lanzamiento</option>
+                        <option value="year">Por Año</option>
                         <option value="rating">Por Rating</option>
                         <option value="name">Por Nombre</option>
                     </select>
@@ -424,7 +425,7 @@
                 </div>
                 <div class="form-group">
                     <label for="vinyl-main-genre">Género Principal *</label>
-                    <input type="text" id="vinyl-main-genre" required>
+                    <select id="vinyl-main-genre" required></select>
                 </div>
                 <div class="form-group">
                     <label for="vinyl-genre">Género Específico</label>
@@ -508,7 +509,7 @@
                 </div>
                 <div class="form-group">
                     <label for="rotation-main-genre">Género Principal *</label>
-                    <input type="text" id="rotation-main-genre" required>
+                    <select id="rotation-main-genre" required></select>
                 </div>
                 <div class="form-group">
                     <label for="rotation-pending-listens">Escuchas Pendientes *</label>

@@ -645,7 +645,8 @@ main {
     font-weight: bold;
 }
 
-.top-album-country {
+.top-album-country,
+.top-album-release-date {
     background: #f0f0f0;
     color: #666;
     padding: 2px 8px;
@@ -1931,7 +1932,8 @@ main {
     }
 
     .top-album-year,
-    .top-album-country {
+    .top-album-country,
+    .top-album-release-date {
         font-size: 0.75em;
         padding: 3px 8px;
     }
@@ -2318,6 +2320,10 @@ main {
     transition: all 0.3s ease;
 }
 
+.status-select.color-input {
+    cursor: text;
+}
+
 .status-select:focus {
     outline: none;
     border-color: #667eea;
@@ -2572,8 +2578,58 @@ main {
         font-size: 1em;
     }
 
+    /* Top canciones: tarjeta compacta con imagen pequeña y rating bajo el texto */
+    .top-song-card {
+        display: grid;
+        grid-template-columns: 28px 64px minmax(0, 1fr);
+        grid-template-areas:
+            "rank image info"
+            "rank image rating";
+        align-items: center;
+        column-gap: 12px;
+        row-gap: 4px;
+        padding: 12px;
+        margin: 10px 0;
+    }
+
+    .top-song-rank {
+        grid-area: rank;
+        min-width: 0;
+        font-size: 1.2em;
+    }
+
     .top-song-image {
-        width: 180px;
-        height: 180px;
+        grid-area: image;
+        width: 64px;
+        height: 64px;
+    }
+
+    .top-song-info {
+        grid-area: info;
+        align-self: end;
+    }
+
+    .top-song-name {
+        font-size: 0.95em;
+        margin-bottom: 2px;
+        overflow-wrap: anywhere;
+    }
+
+    .top-song-album,
+    .top-song-artist {
+        font-size: 0.8em;
+        overflow-wrap: anywhere;
+    }
+
+    .top-song-artist {
+        margin-top: 1px;
+    }
+
+    .top-song-rating {
+        grid-area: rating;
+        align-self: start;
+        min-width: 0;
+        text-align: left;
+        font-size: 1em;
     }
 }
